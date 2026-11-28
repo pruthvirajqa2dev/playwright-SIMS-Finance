@@ -1,0 +1,58 @@
+{
+  "generatedAt": "2026-11-28T16:52:45.911Z",
+  "pivotDate": "2026-11-21",
+  "beforeWindow": {
+    "from": "2026-10-29",
+    "to": "2026-11-20",
+    "runsAnalysed": 10
+  },
+  "afterWindow": {
+    "from": "2026-11-23",
+    "to": "2026-11-27",
+    "runsAnalysed": 3
+  },
+  "beforeEnvs": [
+    "UAT"
+  ],
+  "afterEnvs": [
+    "UAT"
+  ],
+  "overallVerdict": "Regressed",
+  "regressions": [
+    {
+      "testTitle": "NML510 - Trial Balance Report @shard1",
+      "beforeFailureRate": 60,
+      "afterFailureRate": 67,
+      "beforeFlakyRate": 0,
+      "afterFlakyRate": 0,
+      "failureDelta": 7,
+      "flakyDelta": 0,
+      "verdict": "Regressed",
+      "riskLevel": "Critical",
+      "errorSamplesBefore": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed  Locator: locator('*[id^=ui-id"
+      ],
+      "errorSamplesAfter": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed  Locator: locator('*[id^=ui-id"
+      ]
+    }
+  ],
+  "improvements": [],
+  "newFailures": [],
+  "resolvedFailures": [],
+  "actionItems": [
+    "Investigate the increased failure rate of 'NML510 - Trial Balance Report' post-pivot.",
+    "Analyze the error messages for potential changes in the report generation process.",
+    "Review the test environment setup for consistency between before and after the pivot.",
+    "Monitor for any patterns in test failures across different runs.",
+    "Consider additional logging during report generation to capture more context."
+  ],
+  "executiveSummary": [
+    "The 'NML510 - Trial Balance Report' failure rate increased from 60% to 67% after the pivot on 2026-11-21.",
+    "One regression was observed, with no improvements or stable tests in the same category.",
+    "This pattern may indicate a potential issue with the report generation process.",
+    "Increased failures could affect the accuracy of financial reporting for stakeholders.",
+    "Further investigation into the error messages may clarify the underlying issue.",
+    "Consistency in the test environment setup should be reviewed to rule out confounding factors."
+  ]
+}

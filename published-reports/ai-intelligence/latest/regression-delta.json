@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-11-27T18:04:32.256Z",
-  "pivotDate": "2026-11-20",
+  "generatedAt": "2026-11-28T16:52:45.911Z",
+  "pivotDate": "2026-11-21",
   "beforeWindow": {
-    "from": "2026-10-28",
-    "to": "2026-11-19",
+    "from": "2026-10-29",
+    "to": "2026-11-20",
     "runsAnalysed": 10
   },
   "afterWindow": {
-    "from": "2026-11-20",
+    "from": "2026-11-23",
     "to": "2026-11-27",
-    "runsAnalysed": 4
+    "runsAnalysed": 3
   },
   "beforeEnvs": [
     "UAT"
@@ -21,11 +21,11 @@
   "regressions": [
     {
       "testTitle": "NML510 - Trial Balance Report @shard1",
-      "beforeFailureRate": 50,
-      "afterFailureRate": 75,
+      "beforeFailureRate": 60,
+      "afterFailureRate": 67,
       "beforeFlakyRate": 0,
       "afterFlakyRate": 0,
-      "failureDelta": 25,
+      "failureDelta": 7,
       "flakyDelta": 0,
       "verdict": "Regressed",
       "riskLevel": "Critical",
@@ -39,38 +39,20 @@
   ],
   "improvements": [],
   "newFailures": [],
-  "resolvedFailures": [
-    {
-      "testTitle": "SIMS_TB_SCHOOL - XQuery Report - Execute @shard2",
-      "beforeFailureRate": 10,
-      "afterFailureRate": 0,
-      "beforeFlakyRate": 20,
-      "afterFlakyRate": 25,
-      "failureDelta": -10,
-      "flakyDelta": 5,
-      "verdict": "Resolved",
-      "riskLevel": "Low",
-      "errorSamplesBefore": [
-        "Error: locator.click: Target page, context or browser has been closed Call log: \u001b[2m  - waiting for locator('.esr_mainbu"
-      ],
-      "errorSamplesAfter": []
-    }
-  ],
+  "resolvedFailures": [],
   "actionItems": [
-    "Investigate the cause of the 25% increase in failure rate for 'NML510 - Trial Balance Report'.",
-    "Analyze the timing and context of failures to identify potential instability.",
-    "Review the locator visibility issues reported in the regression errors.",
-    "Monitor the flaky behaviour in 'SIMS_TB_SCHOOL - XQuery Report' for further patterns.",
-    "Compare pre- and post-pivot error logs for additional insights."
+    "Investigate the increased failure rate of 'NML510 - Trial Balance Report' post-pivot.",
+    "Analyze the error messages for potential changes in the report generation process.",
+    "Review the test environment setup for consistency between before and after the pivot.",
+    "Monitor for any patterns in test failures across different runs.",
+    "Consider additional logging during report generation to capture more context."
   ],
   "executiveSummary": [
-    "The 'NML510 - Trial Balance Report' failure rate increased from 50% to 75% after the pivot on 2026-11-20.",
-    "One new failure was observed, while one test improved from 10% to 0% failure rate.",
-    "The regression may indicate issues with locator visibility in the report generation process.",
-    "This pattern could reflect instability affecting financial reporting accuracy.",
-    "May impact the reliability of trial balance reports for finance staff.",
-    "Further investigation into the timing of failures may provide clarity.",
-    "Monitoring the flaky behaviour in XQuery reports is recommended for potential risks.",
-    "Reviewing error logs around the pivot date may help isolate the cause."
+    "The 'NML510 - Trial Balance Report' failure rate increased from 60% to 67% after the pivot on 2026-11-21.",
+    "One regression was observed, with no improvements or stable tests in the same category.",
+    "This pattern may indicate a potential issue with the report generation process.",
+    "Increased failures could affect the accuracy of financial reporting for stakeholders.",
+    "Further investigation into the error messages may clarify the underlying issue.",
+    "Consistency in the test environment setup should be reviewed to rule out confounding factors."
   ]
 }
