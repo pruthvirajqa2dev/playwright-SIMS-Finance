@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-28T16:52:45.911Z",
-  "pivotDate": "2026-11-21",
+  "generatedAt": "2026-11-29T16:56:55.151Z",
+  "pivotDate": "2026-11-22",
   "beforeWindow": {
-    "from": "2026-10-29",
+    "from": "2026-10-30",
     "to": "2026-11-20",
     "runsAnalysed": 10
   },
@@ -41,18 +41,17 @@
   "newFailures": [],
   "resolvedFailures": [],
   "actionItems": [
-    "Investigate the increased failure rate of 'NML510 - Trial Balance Report' post-pivot.",
-    "Analyze the error messages for potential changes in the report generation process.",
-    "Review the test environment setup for consistency between before and after the pivot.",
-    "Monitor for any patterns in test failures across different runs.",
-    "Consider additional logging during report generation to capture more context."
+    "Investigate the cause of the 7% increase in failure rate for 'NML510 - Trial Balance Report'.",
+    "Review the error messages for 'NML510' to identify potential timing issues.",
+    "Analyze the test environment for any changes that may have impacted stability.",
+    "Conduct a deeper analysis of the test's dependencies and data state.",
+    "Monitor future runs for any emerging patterns or additional regressions."
   ],
   "executiveSummary": [
-    "The 'NML510 - Trial Balance Report' failure rate increased from 60% to 67% after the pivot on 2026-11-21.",
-    "One regression was observed, with no improvements or stable tests in the same category.",
-    "This pattern may indicate a potential issue with the report generation process.",
-    "Increased failures could affect the accuracy of financial reporting for stakeholders.",
-    "Further investigation into the error messages may clarify the underlying issue.",
-    "Consistency in the test environment setup should be reviewed to rule out confounding factors."
+    "The 'NML510 - Trial Balance Report' test failure rate increased from 60% to 67% after the pivot date.",
+    "One regression was observed, with no improvements or resolved issues in the testing period.",
+    "This pattern may indicate a timing issue affecting the visibility of UI elements.",
+    "Increased failure rates could lead to inconsistencies in financial reporting for users.",
+    "Further investigation into the test's execution environment may clarify the observed regression."
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T16:52:38.073Z",
+  "generatedAt": "2026-11-29T16:56:47.798Z",
   "runsAnalysed": 15,
   "runsWithIssues": 15,
   "reportBaseUrl": "https://pruthvirajqa2dev.github.io/playwright-SIMS-Finance/published-reports/",
@@ -142,8 +142,8 @@
       "mostFrequentError": "strict mode violation",
       "timeoutSuspected": false,
       "environmentSpecific": false,
-      "failureHypothesis": "The locator may be targeting multiple elements, causing strict mode violations.",
-      "recommendation": "Review the locator strategy to ensure it targets a single element."
+      "failureHypothesis": "The locator may be too broad, resolving to multiple elements causing strict mode violations.",
+      "recommendation": "Refine the locator to ensure it targets a single element."
     },
     {
       "testTitle": "NML510 - Trial Balance Report @shard1",
@@ -155,7 +155,7 @@
       "timeoutSuspected": false,
       "environmentSpecific": false,
       "failureHypothesis": "Timing issues may prevent the locator from being visible when expected.",
-      "recommendation": "Investigate timing and visibility of elements during report generation."
+      "recommendation": "Investigate timing adjustments or add waits for the locator."
     },
     {
       "testTitle": "SIMS_TB_SCHOOL - XQuery Report - Execute @shard2",
@@ -166,8 +166,8 @@
       "mostFrequentError": "Target page has been closed",
       "timeoutSuspected": false,
       "environmentSpecific": false,
-      "failureHypothesis": "The test may be affected by timing issues related to page transitions.",
-      "recommendation": "Add waits or checks to ensure the page is fully loaded before interactions."
+      "failureHypothesis": "The test may be affected by timing issues related to page navigation.",
+      "recommendation": "Add checks to ensure the page is fully loaded before interactions."
     },
     {
       "testTitle": "RSS570 - Crystal Report @shard1",
@@ -179,7 +179,7 @@
       "timeoutSuspected": false,
       "environmentSpecific": false,
       "failureHypothesis": "No failures observed across profiled runs.",
-      "recommendation": "Monitor for future runs to ensure stability remains."
+      "recommendation": "Monitor for future runs to confirm stability."
     },
     {
       "testTitle": "Login and Logout @shard2",
@@ -191,7 +191,7 @@
       "timeoutSuspected": false,
       "environmentSpecific": false,
       "failureHypothesis": "No failures observed across profiled runs.",
-      "recommendation": "Continue to monitor for any changes in performance."
+      "recommendation": "Continue monitoring for consistency."
     },
     {
       "testTitle": "File upload using SPC420 @shard2",
@@ -203,7 +203,7 @@
       "timeoutSuspected": false,
       "environmentSpecific": false,
       "failureHypothesis": "No failures observed across profiled runs.",
-      "recommendation": "Maintain current practices as no issues have been detected."
+      "recommendation": "Continue monitoring for consistency."
     },
     {
       "testTitle": "Help screen @shard2",
@@ -215,7 +215,7 @@
       "timeoutSuspected": false,
       "environmentSpecific": false,
       "failureHypothesis": "No failures observed across profiled runs.",
-      "recommendation": "Continue regular monitoring for any potential issues."
+      "recommendation": "Continue monitoring for consistency."
     }
   ],
   "coFailurePatterns": [
@@ -233,17 +233,17 @@
     "NML510 - Trial Balance Report @shard1"
   ],
   "actionItems": [
-    "Investigate locator strategies in RSS310Q to avoid strict mode violations.",
-    "Review timing and visibility issues in NML510 to improve reliability.",
-    "Enhance page load checks in SIMS_TB_SCHOOL to reduce flaky behaviour.",
-    "Monitor stable tests for any emerging issues in future runs.",
-    "Assess shared data states for co-failing tests to identify dependencies."
+    "Refine locators in unstable tests to reduce strict mode violations.",
+    "Investigate timing issues in the Trial Balance Report test.",
+    "Monitor flaky tests for patterns in future runs.",
+    "Review shared dependencies in co-failing tests.",
+    "Ensure stable tests maintain their reliability in future runs."
   ],
   "executiveSummary": [
-    "100% of runs for RSS310Q failed, indicating critical instability.",
+    "100% of runs for RSS310Q failed, indicating severe instability.",
     "53% failure rate observed for NML510, with additional flaky behaviour.",
-    "Two tests showed co-failure patterns, suggesting shared data state issues.",
-    "Stable tests performed without failures, indicating some reliability.",
-    "Focus on improving locator strategies and timing for unstable tests."
+    "Flaky behaviour detected in SIMS_TB_SCHOOL, suggesting timing issues.",
+    "Co-failure between NML510 and RSS310Q may indicate shared dependencies.",
+    "Stable tests like Login and Logout show no failures, indicating reliability."
   ]
 }
