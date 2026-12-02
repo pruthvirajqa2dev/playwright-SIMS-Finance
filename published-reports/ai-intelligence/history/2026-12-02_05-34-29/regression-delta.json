@@ -1,0 +1,57 @@
+{
+  "generatedAt": "2026-12-02T05:34:06.277Z",
+  "pivotDate": "2026-11-25",
+  "beforeWindow": {
+    "from": "2026-11-02",
+    "to": "2026-11-24",
+    "runsAnalysed": 10
+  },
+  "afterWindow": {
+    "from": "2026-11-25",
+    "to": "2026-12-02",
+    "runsAnalysed": 4
+  },
+  "beforeEnvs": [
+    "UAT"
+  ],
+  "afterEnvs": [
+    "UAT"
+  ],
+  "overallVerdict": "Improved",
+  "regressions": [],
+  "improvements": [
+    {
+      "testTitle": "NML510 - Trial Balance Report @shard1",
+      "beforeFailureRate": 60,
+      "afterFailureRate": 50,
+      "beforeFlakyRate": 0,
+      "afterFlakyRate": 0,
+      "failureDelta": -10,
+      "flakyDelta": 0,
+      "verdict": "Improved",
+      "riskLevel": "High",
+      "errorSamplesBefore": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed  Locator: locator('*[id^=ui-id"
+      ],
+      "errorSamplesAfter": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed  Locator: locator('*[id^=ui-id"
+      ]
+    }
+  ],
+  "newFailures": [],
+  "resolvedFailures": [],
+  "actionItems": [
+    "Monitor the stability of the 'NML510 - Trial Balance Report' test for further improvements.",
+    "Investigate the cause of the high-risk designation despite the improvement.",
+    "Continue tracking failure rates in the UAT environment for future regressions.",
+    "Review the error messages for potential underlying issues that may resurface.",
+    "Ensure consistent test conditions to maintain the observed improvement."
+  ],
+  "executiveSummary": [
+    "The 'NML510 - Trial Balance Report' test improved from a 60% to 50% failure rate after the pivot on 2026-11-25.",
+    "One test showed improvement, while six tests remained stable with no changes in failure rates.",
+    "The observed pattern may indicate a positive trend in report generation reliability.",
+    "Continued monitoring is essential to ensure this improvement is sustained over time.",
+    "The high-risk designation suggests further investigation is warranted despite the improvement."
+  ]
+}

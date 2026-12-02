@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T21:02:40.247Z",
+  "generatedAt": "2026-12-02T05:33:58.893Z",
   "runsAnalysed": 15,
   "runsWithIssues": 15,
   "reportBaseUrl": "https://pruthvirajqa2dev.github.io/playwright-SIMS-Finance/published-reports/",
@@ -12,8 +12,8 @@
       "passCount": 0,
       "failureRate": 100,
       "flakyRate": 0,
-      "avgDurationMs": 59771,
-      "lastSeen": "2026-11-27_17-59-47",
+      "avgDurationMs": 59686,
+      "lastSeen": "2026-12-02_05-30-03",
       "errorSamples": [
         "Error: locator.dblclick: Error: strict mode violation: locator('.esr_grid_sort_span').locator('..') resolved to 2 elements:     1) <div>…</div> aka lo"
       ],
@@ -23,18 +23,18 @@
       "runsByEnv": {
         "UAT": 15
       },
-      "lastFailureTimestamp": "2026-11-27_17-59-47"
+      "lastFailureTimestamp": "2026-12-02_05-30-03"
     },
     {
       "testTitle": "NML510 - Trial Balance Report @shard1",
       "totalRuns": 15,
       "failureCount": 8,
-      "flakyCount": 1,
-      "passCount": 6,
+      "flakyCount": 0,
+      "passCount": 7,
       "failureRate": 53,
-      "flakyRate": 7,
-      "avgDurationMs": 202983,
-      "lastSeen": "2026-11-27_17-59-47",
+      "flakyRate": 0,
+      "avgDurationMs": 187964,
+      "lastSeen": "2026-12-02_05-30-03",
       "errorSamples": [
         "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed  Locator: locator('*[id^=ui-id]').locator('text=\"Background "
       ],
@@ -54,8 +54,8 @@
       "passCount": 11,
       "failureRate": 7,
       "flakyRate": 20,
-      "avgDurationMs": 31106,
-      "lastSeen": "2026-11-27_17-59-47",
+      "avgDurationMs": 31259,
+      "lastSeen": "2026-12-02_05-30-03",
       "errorSamples": [
         "Error: locator.click: Target page, context or browser has been closed Call log: \u001b[2m  - waiting for locator('.esr_mainbutton[value=\\'Close\\']')\u001b[22m \u001b"
       ],
@@ -75,8 +75,8 @@
       "passCount": 14,
       "failureRate": 0,
       "flakyRate": 7,
-      "avgDurationMs": 142392,
-      "lastSeen": "2026-11-27_17-59-47",
+      "avgDurationMs": 132664,
+      "lastSeen": "2026-12-02_05-30-03",
       "errorSamples": [],
       "failuresByEnv": {},
       "runsByEnv": {
@@ -91,8 +91,8 @@
       "passCount": 15,
       "failureRate": 0,
       "flakyRate": 0,
-      "avgDurationMs": 9875,
-      "lastSeen": "2026-11-27_17-59-47",
+      "avgDurationMs": 10022,
+      "lastSeen": "2026-12-02_05-30-03",
       "errorSamples": [],
       "failuresByEnv": {},
       "runsByEnv": {
@@ -107,8 +107,8 @@
       "passCount": 15,
       "failureRate": 0,
       "flakyRate": 0,
-      "avgDurationMs": 23507,
-      "lastSeen": "2026-11-27_17-59-47",
+      "avgDurationMs": 23177,
+      "lastSeen": "2026-12-02_05-30-03",
       "errorSamples": [],
       "failuresByEnv": {},
       "runsByEnv": {
@@ -123,8 +123,8 @@
       "passCount": 14,
       "failureRate": 0,
       "flakyRate": 0,
-      "avgDurationMs": 9028,
-      "lastSeen": "2026-11-27_17-59-47",
+      "avgDurationMs": 9222,
+      "lastSeen": "2026-12-02_05-30-03",
       "errorSamples": [],
       "failuresByEnv": {},
       "runsByEnv": {
@@ -142,7 +142,7 @@
       "mostFrequentError": "strict mode violation",
       "timeoutSuspected": false,
       "environmentSpecific": false,
-      "failureHypothesis": "The strict mode violation suggests a brittle selector issue due to multiple elements matching.",
+      "failureHypothesis": "The strict mode violation suggests a brittle selector issue due to multiple matching elements.",
       "recommendation": "Refactor the selector to ensure it targets a unique element."
     },
     {
@@ -150,12 +150,12 @@
       "stabilityLabel": "Unstable",
       "priority": "High",
       "failureRate": 53,
-      "flakyRate": 7,
-      "mostFrequentError": "locator toBeVisible failed",
+      "flakyRate": 0,
+      "mostFrequentError": "none",
       "timeoutSuspected": false,
       "environmentSpecific": false,
-      "failureHypothesis": "The visibility failure may indicate timing issues with the report rendering.",
-      "recommendation": "Implement waits to ensure the report is fully loaded before assertions."
+      "failureHypothesis": "High failure rate may indicate timing issues with the visibility of dynamic elements.",
+      "recommendation": "Investigate the timing of element rendering and adjust wait strategies."
     },
     {
       "testTitle": "SIMS_TB_SCHOOL - XQuery Report - Execute @shard2",
@@ -163,11 +163,11 @@
       "priority": "Medium",
       "failureRate": 7,
       "flakyRate": 20,
-      "mostFrequentError": "Target page has been closed",
+      "mostFrequentError": "Target page, context or browser has been closed",
       "timeoutSuspected": false,
       "environmentSpecific": false,
-      "failureHypothesis": "The closed page error suggests potential timing issues or unexpected navigation.",
-      "recommendation": "Review navigation flow to ensure the page remains open during execution."
+      "failureHypothesis": "Flaky behaviour suggests intermittent issues with page load or context stability.",
+      "recommendation": "Add more robust checks for page readiness before executing actions."
     },
     {
       "testTitle": "RSS570 - Crystal Report @shard1",
@@ -178,8 +178,8 @@
       "mostFrequentError": "none",
       "timeoutSuspected": false,
       "environmentSpecific": false,
-      "failureHypothesis": "Flaky behaviour may suggest intermittent UI issues or timing inconsistencies.",
-      "recommendation": "Monitor for patterns in flaky behaviour during peak usage times."
+      "failureHypothesis": "Flaky behaviour may indicate sporadic UI rendering issues.",
+      "recommendation": "Monitor for patterns in flaky runs to identify potential UI instability."
     },
     {
       "testTitle": "Login and Logout @shard2",
@@ -234,16 +234,19 @@
   ],
   "actionItems": [
     "Investigate selector issues in RSS310Q to improve stability.",
-    "Enhance timing controls in NML510 to reduce visibility failures.",
-    "Monitor flaky behaviour in RSS570 for patterns during peak times.",
-    "Review navigation flow in SIMS_TB_SCHOOL to prevent closed page errors.",
-    "Continue monitoring stable tests for any future anomalies."
+    "Review timing strategies in NML510 to reduce failure rates.",
+    "Monitor flaky behaviour in SIMS_TB_SCHOOL for patterns.",
+    "Enhance checks for page readiness in flaky tests.",
+    "Continue to track stable tests for any future anomalies."
   ],
   "executiveSummary": [
     "100% of runs for RSS310Q failed, indicating severe instability.",
-    "53% failure rate observed in NML510, suggesting potential timing issues.",
-    "Flaky behaviour detected in SIMS_TB_SCHOOL and RSS570, warranting further investigation.",
-    "Co-failure between NML510 and RSS310Q may indicate shared data state issues.",
-    "Stable tests like Login and Logout showed no failures, indicating reliability."
+    "53% failure rate observed for NML510, suggesting potential timing issues.",
+    "Two tests showed flaky behaviour, with rates of 20% and 7%.",
+    "Co-failure between NML510 and RSS310Q may indicate shared dependencies.",
+    "Stable tests showed no failures, indicating reliability in those areas.",
+    "Focus on improving the reliability of unstable tests to enhance overall quality.",
+    "Investigate timing and selector issues to reduce failure rates.",
+    "Monitoring and adjustments are essential to maintain test integrity."
   ]
 }
