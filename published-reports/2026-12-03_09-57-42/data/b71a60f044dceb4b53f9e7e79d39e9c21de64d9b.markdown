@@ -1,0 +1,579 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: Post-Deployment-Tests/PostChecksTests.spec.ts >> Postchecks on environment:UAT >> RSS310Q - Attachments @shard2
+- Location: src/tests/Post-Deployment-Tests/PostChecksTests.spec.ts:445:13
+
+# Error details
+
+```
+Test timeout of 200000ms exceeded.
+```
+
+```
+Error: locator.click: Test timeout of 200000ms exceeded.
+Call log:
+  - waiting for locator('[aria-label=\'Your Last 20 Accessed Options\']').first()
+    - locator resolved to <li tabindex="0" data-tag="1" data-tipped="true" form="sid4573_esr_nav" data-control_owner_id="" data-page_name="esr_nav" data-type="NAVIGATIONPANE" name="sid4573_esr_nav_ESR_NAV_PANE" data-control_owner="NAVIGATIONPANE" class="navigation_section_selected_li" onblur="esr_ControlBlur(this, event);" onclick="esr_ControlClick(this, event);" onfocus="esr_ControlFocus(this, event);" id="sid4573_esr_nav_ESR_NAV_PANE_HISTORY" aria-label="Your Last 20 Accessed Options" onchange="esr_ControlChange(this, ev…>…</li>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - element is outside of the viewport
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - element is outside of the viewport
+    - retrying click action
+      - waiting 100ms
+    383 × waiting for element to be visible, enabled and stable
+        - element is visible, enabled and stable
+        - scrolling into view if needed
+        - done scrolling
+        - element is outside of the viewport
+      - retrying click action
+        - waiting 500ms
+
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - generic "Click here to show the navigation panel" [ref=e7] [cursor=pointer]: 
+        - generic "Click here to navigate to your homepage" [ref=e8] [cursor=pointer]
+      - heading "SIMS Finance" [level=2] [ref=e10]
+      - text: 
+      - generic [ref=e12]:
+        - heading "SIMS Finance Demo Site 130" [level=3] [ref=e13]
+        - generic [ref=e14] [cursor=pointer]: 
+        - text: 
+        - generic [ref=e15] [cursor=pointer]:
+          - generic [ref=e16]:  
+          - text: Finance Director
+          - generic [ref=e17]: 
+    - text:   
+  - generic [ref=e20]:
+    - generic [ref=e22]:
+      - generic [ref=e24]:
+        - button "Quick Launch" [active] [ref=e31] [cursor=pointer]:
+          - generic [ref=e33]: 
+        - text: 
+        - button "Spaces" [ref=e40] [cursor=pointer]:
+          - generic [ref=e42]: 
+        - text: 
+        - button "Recent History" [ref=e49] [cursor=pointer]:
+          - generic [ref=e51]: 
+        - text:     
+        - button "Favourites" [ref=e58] [cursor=pointer]:
+          - generic [ref=e60]: 
+        - text:    
+        - generic: 
+      - generic [ref=e62] [cursor=pointer]:
+        - generic [ref=e63]: 
+        - generic [ref=e64]: 
+    - generic [ref=e66]:
+      - generic [ref=e68]:
+        - text: 
+        - list [ref=e70]:
+          - generic [ref=e72]:
+            - generic [ref=e75]: 
+            - generic [ref=e76]: Last successful login was Thursday, 03-Dec-2026 09:50:23.
+        - text: 
+      - table [ref=e77]:
+        - rowgroup [ref=e78]:
+          - row [ref=e79]:
+            - cell [ref=e80]:
+              - list [ref=e82]:
+                - listitem [ref=e83]:
+                  - heading "News Messages" [level=3] [ref=e85]
+                  - generic [ref=e89]:
+                    - heading "SIMS Finance Message" [level=1] [ref=e90]
+                    - generic [ref=e93]:
+                      - generic [ref=e94]:
+                        - generic [ref=e97]: 
+                        - generic [ref=e99]:
+                          - text: Upgrade to 3.10.0; Weekend November 14 2026; Update (16/11/2026)
+                          - text: We are pleased to inform you that SIMS Finance has been upgraded to 3.10.0.
+                          - text: Details of the new functionality and issues resolved are available from the release note here.
+                      - generic [ref=e100]:
+                        - generic [ref=e103]: 
+                        - generic [ref=e105]:
+                          - text: Upgrade to 3.10.1; Weekend December 4 2026; Update (02/12/2026)
+                          - text: We are carrying out an upgrade to SIMS Finance over the weekend of December 4.
+                          - text: The system will be unavailable between Friday December 4 at 17:00 and Monday December 7 at 08:00.
+                          - text: This upgrade will include enhancements to Sales Ledger, all other features are unaffected.
+                - listitem [ref=e106]:
+                  - heading "User Messages" [level=3] [ref=e108]
+                  - generic [ref=e117]: No User Messages Found
+                - listitem [ref=e118]:
+                  - generic [ref=e119]:
+                    - heading "Tasks" [level=3] [ref=e120]
+                    - generic "Refresh this module 'ADM017'" [ref=e122] [cursor=pointer]: 
+                  - generic [ref=e125]:
+                    - table [ref=e127]:
+                      - rowgroup [ref=e128]:
+                        - row "2 Tasks  View 2 View  Overdue 0 Due Soon 0 Upcoming" [ref=e129]:
+                          - cell "2 Tasks  View" [ref=e130]:
+                            - generic [ref=e135]:
+                              - generic [ref=e139]:
+                                - heading "2" [level=1] [ref=e140]
+                                - heading "Tasks" [level=5] [ref=e141]
+                              - generic [ref=e143]:
+                                - generic [ref=e145]: 
+                                - generic [ref=e146]: View
+                          - cell "2 View  Overdue 0 Due Soon 0 Upcoming" [ref=e147]:
+                            - generic [ref=e152]:
+                              - generic [ref=e153]:
+                                - heading "2" [level=5] [ref=e156]
+                                - generic [ref=e157]:
+                                  - generic [ref=e158]:
+                                    - heading "View" [level=5] [ref=e159]
+                                    - generic [ref=e160]: 
+                                  - generic [ref=e161]: Overdue
+                              - generic [ref=e162]:
+                                - heading "0" [level=5] [ref=e165]
+                                - generic [ref=e167]: Due Soon
+                              - generic [ref=e168]:
+                                - heading "0" [level=5] [ref=e171]
+                                - generic [ref=e173]: Upcoming
+                    - table [ref=e176]:
+                      - rowgroup [ref=e177]:
+                        - row "Priority Tasks" [ref=e178]:
+                          - cell "Priority Tasks" [ref=e179]:
+                            - generic [ref=e181]: Priority Tasks 
+                    - generic [ref=e182]:
+                      - generic [ref=e186]:
+                        - generic [ref=e187]:
+                          - generic [ref=e189]:
+                            - generic [ref=e191]: 
+                            - heading "Overdue" [level=5] [ref=e192]
+                          - generic [ref=e193]:
+                            - generic [ref=e195]: 
+                            - generic [ref=e196]:
+                              - text: Q Credit Notes Requiring Authorisation
+                              - text: Credit Note CRNBEFORE for Eastern Water Authority for -£123.00 requires Authorisation by you.
+                        - generic [ref=e197]:
+                          - generic [ref=e199]:
+                            - generic [ref=e201]: 
+                            - heading "Overdue" [level=5] [ref=e202]
+                          - generic [ref=e203]:
+                            - generic [ref=e205]: 
+                            - generic [ref=e206]:
+                              - text: Q Credit Notes Requiring Authorisation
+                              - text: Credit Note CRDN00001 for GLS for -£3513.51 requires Authorisation by you.
+                      - generic [ref=e213]:
+                        - generic [ref=e215]: 
+                        - generic [ref=e216]: View All
+                    - table [ref=e219]:
+                      - rowgroup [ref=e220]:
+                        - row "Task Summary" [ref=e221]:
+                          - cell "Task Summary" [ref=e222]:
+                            - generic [ref=e224]: Task Summary 
+                    - table [ref=e227]:
+                      - rowgroup [ref=e228]:
+                        - row "More  Q Credit Notes Requiring Authorisation (2)" [ref=e229]:
+                          - cell [ref=e230]:
+                            - generic [ref=e234]:  􏀭
+                          - cell "More  Q Credit Notes Requiring Authorisation (2)" [ref=e235]:
+                            - generic [ref=e237]:
+                              - generic [ref=e238]:
+                                - heading "More" [level=5] [ref=e239]
+                                - generic [ref=e240]: 
+                              - generic [ref=e241]: Q Credit Notes Requiring Authorisation (2)
+                              - text: 
+            - cell "Favourites NML400 - Accounts Master/Transaction Enquiry - Green Abbey School RSS310Q - Purchase Orders" [ref=e242]:
+              - list [ref=e244]:
+                - listitem [ref=e245]:
+                  - heading "Favourites" [level=3] [ref=e247]
+                  - generic [ref=e255]:
+                    - generic [ref=e256]:
+                      - generic [ref=e259]: 
+                      - generic [ref=e261]: NML400 - Accounts Master/Transaction Enquiry - Green Abbey School
+                    - generic [ref=e262]:
+                      - generic [ref=e265]: 
+                      - generic [ref=e267]: RSS310Q - Purchase Orders
+  - status [ref=e268]
+  - dialog [ref=e269]:
+    - button " Close" [ref=e272] [cursor=pointer]:
+      - generic [ref=e273]: 
+      - text: Close
+    - generic [ref=e276]:
+      - table [ref=e278]:
+        - rowgroup [ref=e279]:
+          - row "Type to filter menus or enter Option Id to launch. Click to open a new browser window" [ref=e280]:
+            - cell "Type to filter menus or enter Option Id to launch." [ref=e281]:
+              - generic [ref=e287]:
+                - generic [ref=e288]: Launch
+                - generic [ref=e289]:
+                  - textbox "Type to filter menus or enter Option Id to launch." [ref=e290]:
+                    - /placeholder: type here to search for options...
+                  - text: 
+            - cell "Click to open a new browser window" [ref=e291]:
+              - table [ref=e294]:
+                - rowgroup [ref=e295]:
+                  - row "Click to open a new browser window" [ref=e296]:
+                    - cell "Click to open a new browser window" [ref=e297]:
+                      - generic [ref=e299]:
+                        - link "Click to open a new browser window" [ref=e300] [cursor=pointer]:
+                          - /url: "#"
+                          - text: New Window
+                        - text: 
+      - table [ref=e302]:
+        - rowgroup [ref=e303]:
+          - row "Menus Your Last 20 Accessed Options Favourites Homepages Tools Crystal AND XQuery Reports you have access to by Security Group Business Intelligence Your last 10 Submitted Documents Your last 10 Submitted Jobs Tasks that require your attention User Details Help AND About User Documentation XQUERY - SIMS Trial Balance School SPC420 - File Manager RSS570 - Outstanding Accruals CMS640 - Statement Reconciliation SLS310 - Invoice Entry SLS390 - Allocations RSS310Q - Purchase Orders NML510 - Trial Balance Report (Standard) CMS340 - Lodgement Entry CMS315 - Receipt Disbursement CMS342 - Lodgement Enquiry SLS400 - Enquiry CMS335 - Lodgement Confirmation SLSINVWKS - AR Invoices CMS301 - Single Receipt Entry CMS400 - Bank Account/Transaction Enquiry CMS303 - Receipt Enquiry XQUERY - SIMS Package Periods SLS320 - Transfers SLS315 - Credit Note Entry" [ref=e304]:
+            - cell "Menus Your Last 20 Accessed Options Favourites Homepages Tools Crystal AND XQuery Reports you have access to by Security Group Business Intelligence Your last 10 Submitted Documents Your last 10 Submitted Jobs Tasks that require your attention User Details Help AND About User Documentation" [ref=e305]:
+              - list [ref=e309]:
+                - listitem [ref=e310]:
+                  - generic [ref=e312]: 
+                  - link "Menus" [ref=e313] [cursor=pointer]:
+                    - /url: "#"
+                - listitem "Your Last 20 Accessed Options" [ref=e314]:
+                  - generic [ref=e316]: 
+                  - link "Your Last 20 Accessed Options" [ref=e317] [cursor=pointer]:
+                    - /url: "#"
+                    - text: Recent History
+                  - text: 
+                - listitem [ref=e318]:
+                  - generic [ref=e320]: 
+                  - link "Favourites" [ref=e321] [cursor=pointer]:
+                    - /url: "#"
+                - listitem [ref=e322]:
+                  - generic [ref=e324]: 
+                  - link "Homepages" [ref=e325] [cursor=pointer]:
+                    - /url: "#"
+                - listitem [ref=e326]:
+                  - generic [ref=e328]: 
+                  - link "Tools" [ref=e329] [cursor=pointer]:
+                    - /url: "#"
+                - listitem "Crystal AND XQuery Reports you have access to by Security Group" [ref=e330]:
+                  - generic [ref=e332]: 
+                  - link "Crystal AND XQuery Reports you have access to by Security Group" [ref=e333] [cursor=pointer]:
+                    - /url: "#"
+                    - text: Reports
+                - listitem "Business Intelligence" [ref=e334]:
+                  - generic [ref=e336]: 
+                  - link "Business Intelligence" [ref=e337] [cursor=pointer]:
+                    - /url: "#"
+                    - text: IBI
+                - listitem "Your last 10 Submitted Documents" [ref=e338]:
+                  - generic [ref=e340]: 
+                  - link "Your last 10 Submitted Documents" [ref=e341] [cursor=pointer]:
+                    - /url: "#"
+                    - text: Document Updates
+                - listitem "Your last 10 Submitted Jobs" [ref=e342]:
+                  - generic [ref=e344]: 
+                  - link "Your last 10 Submitted Jobs" [ref=e345] [cursor=pointer]:
+                    - /url: "#"
+                    - text: Job Controller
+                - listitem "Tasks that require your attention" [ref=e346]:
+                  - generic [ref=e348]: 
+                  - link "Tasks that require your attention" [ref=e349] [cursor=pointer]:
+                    - /url: "#"
+                    - text: Tasks
+                - listitem [ref=e350]:
+                  - generic [ref=e352]: 
+                  - link "User Details" [ref=e353] [cursor=pointer]:
+                    - /url: "#"
+                - listitem "Help AND About" [ref=e354]:
+                  - generic [ref=e356]: 
+                  - link "Help AND About" [ref=e357] [cursor=pointer]:
+                    - /url: "#"
+                    - text: Help
+                - listitem [ref=e358]:
+                  - generic [ref=e360]: 
+                  - link "User Documentation" [ref=e361] [cursor=pointer]:
+                    - /url: "#"
+            - cell "XQUERY - SIMS Trial Balance School SPC420 - File Manager RSS570 - Outstanding Accruals CMS640 - Statement Reconciliation SLS310 - Invoice Entry SLS390 - Allocations RSS310Q - Purchase Orders NML510 - Trial Balance Report (Standard) CMS340 - Lodgement Entry CMS315 - Receipt Disbursement CMS342 - Lodgement Enquiry SLS400 - Enquiry CMS335 - Lodgement Confirmation SLSINVWKS - AR Invoices CMS301 - Single Receipt Entry CMS400 - Bank Account/Transaction Enquiry CMS303 - Receipt Enquiry XQUERY - SIMS Package Periods SLS320 - Transfers SLS315 - Credit Note Entry" [ref=e363]:
+              - generic [ref=e372]:
+                - generic [ref=e373]:
+                  - generic [ref=e376]: 
+                  - generic [ref=e378]: XQUERY - SIMS Trial Balance School
+                - generic [ref=e379]:
+                  - generic [ref=e382]: 
+                  - generic [ref=e384]: SPC420 - File Manager
+                - generic [ref=e385]:
+                  - generic [ref=e388]: 
+                  - generic [ref=e390]: RSS570 - Outstanding Accruals
+                - generic [ref=e391]:
+                  - generic [ref=e394]: 
+                  - generic [ref=e396]: CMS640 - Statement Reconciliation
+                - generic [ref=e397]:
+                  - generic [ref=e400]: 
+                  - generic [ref=e402]: SLS310 - Invoice Entry
+                - generic [ref=e403]:
+                  - generic [ref=e406]: 
+                  - generic [ref=e408]: SLS390 - Allocations
+                - generic [ref=e409]:
+                  - generic [ref=e412]: 
+                  - generic [ref=e414]: RSS310Q - Purchase Orders
+                - generic [ref=e415]:
+                  - generic [ref=e418]: 
+                  - generic [ref=e420]: NML510 - Trial Balance Report (Standard)
+                - generic [ref=e421]:
+                  - generic [ref=e424]: 
+                  - generic [ref=e426]: CMS340 - Lodgement Entry
+                - generic [ref=e427]:
+                  - generic [ref=e430]: 
+                  - generic [ref=e432]: CMS315 - Receipt Disbursement
+                - generic [ref=e433]:
+                  - generic [ref=e436]: 
+                  - generic [ref=e438]: CMS342 - Lodgement Enquiry
+                - generic [ref=e439]:
+                  - generic [ref=e442]: 
+                  - generic [ref=e444]: SLS400 - Enquiry
+                - generic [ref=e445]:
+                  - generic [ref=e448]: 
+                  - generic [ref=e450]: CMS335 - Lodgement Confirmation
+                - generic [ref=e451]:
+                  - generic [ref=e454]: 
+                  - generic [ref=e456]: SLSINVWKS - AR Invoices
+                - generic [ref=e457]:
+                  - generic [ref=e460]: 
+                  - generic [ref=e462]: CMS301 - Single Receipt Entry
+                - generic [ref=e463]:
+                  - generic [ref=e466]: 
+                  - generic [ref=e468]: CMS400 - Bank Account/Transaction Enquiry
+                - generic [ref=e469]:
+                  - generic [ref=e472]: 
+                  - generic [ref=e474]: CMS303 - Receipt Enquiry
+                - generic [ref=e475]:
+                  - generic [ref=e478]: 
+                  - generic [ref=e480]: XQUERY - SIMS Package Periods
+                - generic [ref=e481]:
+                  - generic [ref=e484]: 
+                  - generic [ref=e486]: SLS320 - Transfers
+                - generic [ref=e487]:
+                  - generic [ref=e490]: 
+                  - generic [ref=e492]: SLS315 - Credit Note Entry
+      - table [ref=e496]:
+        - rowgroup [ref=e497]:
+          - row "Launch Options In New Window" [ref=e498]:
+            - cell [ref=e499]
+            - cell "Launch Options In New Window" [ref=e500]:
+              - generic [ref=e501]: Launch Options In New Window
+            - cell "Launch Options In New Window" [ref=e502]:
+              - generic [ref=e504]:
+                - checkbox "Launch Options In New Window" [ref=e505] [cursor=pointer]: 
+                - text: 
+  - status [ref=e507]
+```
+
+# Test source
+
+```ts
+  77  |     private readonly _saveAllBtnLocator = "#save_all";
+  78  |     public get saveAllBtnLocator(): string {
+  79  |         return this._saveAllBtnLocator;
+  80  |     }
+  81  | 
+  82  |     protected _closeBtnLocator = "#btn_close";
+  83  |     public get closeBtnLocator(): string {
+  84  |         return this._closeBtnLocator;
+  85  |     }
+  86  |     private readonly _breadcrumbLocator = "div[id*=esr_breadcrumb]";
+  87  |     public get breadcrumbLocator(): string {
+  88  |         return this._breadcrumbLocator;
+  89  |     }
+  90  |     private readonly _attachmentBtnLocator = "#esr_attachments_button";
+  91  |     public get attachmentBtnLocator(): string {
+  92  |         return this._attachmentBtnLocator;
+  93  |     }
+  94  |     private readonly _btnElementListLocator = "div.esr_multibutton";
+  95  |     public get btnElementListLocator(): string {
+  96  |         return this._btnElementListLocator;
+  97  |     }
+  98  |     private readonly _multiBtnLocator = ".multibutton_content";
+  99  |     public get multiBtnLocator(): string {
+  100 |         return this._multiBtnLocator;
+  101 |     }
+  102 |     private readonly _commonDhxBtnLocator = ".dhx_button";
+  103 |     public get commonDhxBtnLocator(): string {
+  104 |         return this._commonDhxBtnLocator;
+  105 |     }
+  106 |     private readonly pdfIconLocator =
+  107 |         "div[style*='background-image : url(/staticcontent/images/core/ui/16_16/pdf.png);']";
+  108 | 
+  109 |     private readonly _fileNameAfterUploadLocator = ".dhx_list-item--name";
+  110 |     public get fileNameAfterUploadLocator(): string {
+  111 |         return this._fileNameAfterUploadLocator;
+  112 |     }
+  113 |     private readonly _successMarkLocator = "*[class^=dhx_item--success-mark]";
+  114 |     public get successMarkLocator(): string {
+  115 |         return this._successMarkLocator;
+  116 |     }
+  117 |     private readonly _upArrowLocator = ".fa-sort-amount-up";
+  118 |     public get upArrowLocator(): string {
+  119 |         return this._upArrowLocator;
+  120 |     }
+  121 |     protected _downArrowLocator = ".fa-sort-amount-down";
+  122 |     public get downArrowLocator(): string {
+  123 |         return this._downArrowLocator;
+  124 |     }
+  125 |     private readonly _sortableGridLocator = ".esr_grid_sort_span ";
+  126 |     public get sortableGridLocator(): string {
+  127 |         return this._sortableGridLocator;
+  128 |     }
+  129 | 
+  130 |     private readonly _sortIconLocator = "span.esr_grid_sort_span.fa";
+  131 |     public get sortIconLocator(): string {
+  132 |         return this._sortIconLocator;
+  133 |     }
+  134 | 
+  135 |     private readonly _searchBtnLocator = "#search_button";
+  136 |     public get searchBtnLocator() {
+  137 |         return this._searchBtnLocator;
+  138 |     }
+  139 |     private readonly esrMsgBoxOkBtnLocator = "#esr_messagebox_ok";
+  140 |     protected readonly summaryBtnLabel = "Summary";
+  141 | 
+  142 |     screenshotPath =
+  143 |         "test-results/Postchecks/RunOn" +
+  144 |         new Date().toLocaleDateString("en-GB").replace(/\//g, "") +
+  145 |         "/" +
+  146 |         "Hour " +
+  147 |         new Date().getHours();
+  148 |     //Actions
+  149 | 
+  150 |     // Common navigation methods
+  151 |     /**
+  152 |      * This function is for navigating to provided resource/endpoint
+  153 |      * @param url
+  154 |      */
+  155 |     async navigateTo(url: string) {
+  156 |         await this.page.goto(url);
+  157 |     }
+  158 |     /**
+  159 |      *
+  160 |      */
+  161 |     async navigateBack() {
+  162 |         await this.page.goBack();
+  163 |     }
+  164 |     /**
+  165 |      *
+  166 |      */
+  167 |     async navigateForward() {
+  168 |         await this.page.goForward();
+  169 |     }
+  170 | 
+  171 |     // Common element interaction methods
+  172 |     /**
+  173 |      *
+  174 |      * @param locator
+  175 |      */
+  176 |     async click(locator: string) {
+> 177 |         await this.page.locator(locator).first().click();
+      |                                                  ^ Error: locator.click: Test timeout of 200000ms exceeded.
+  178 |     }
+  179 |     /**
+  180 |      *
+  181 |      * @param locator
+  182 |      */
+  183 |     async dblClick(locator: string) {
+  184 |         await this.page.locator(locator).first().dblclick();
+  185 |     }
+  186 |     /**
+  187 |      *
+  188 |      * @param locator
+  189 |      */
+  190 |     async check(locator: string) {
+  191 |         await this.page.check(locator);
+  192 |     }
+  193 |     /**
+  194 |      *
+  195 |      * @param locator
+  196 |      */
+  197 |     async checkAndVerify(locator: string) {
+  198 |         await this.check(locator);
+  199 |         expect(await this.page.isChecked(locator)).toBeTruthy();
+  200 |     }
+  201 |     /**
+  202 |      *
+  203 |      * @param locator
+  204 |      * @param text
+  205 |      */
+  206 |     async fill(locator: string, text: string) {
+  207 |         await this.page.locator(locator).click();
+  208 |         await this.page.locator(locator).fill(text, { force: true });
+  209 |     }
+  210 |     /**
+  211 |      *
+  212 |      * @param locator
+  213 |      * @param text
+  214 |      */
+  215 |     async fillTextAndVerify(locator: string, text: string) {
+  216 |         // Fill text
+  217 |         logger.info(`Fill text ${text} in locator ${locator}`);
+  218 |         await this.fill(locator, text);
+  219 |         //Verify Text filled
+  220 |         logger.info(`Expecting text ${text} in locator ${locator}`);
+  221 |         await this.expectElementToContainText(locator, text);
+  222 |     }
+  223 |     /**
+  224 |      *
+  225 |      * @param locator
+  226 |      * @param text
+  227 |      */
+  228 |     async fillTextAndVerifyValue(locator: string, value: string) {
+  229 |         // Fill text
+  230 |         logger.info(`Fill text ${value} in locator ${locator}`);
+  231 |         await this.fill(locator, value);
+  232 |         //Verify Text filled
+  233 |         logger.info(`Expecting value ${value} in locator ${locator}`);
+  234 |         await this.expectElementToContainText(locator, value);
+  235 |     }
+  236 |     /**
+  237 |      *
+  238 |      * @param locator
+  239 |      * @param value
+  240 |      */
+  241 |     async selectOption(locator: string, value: string) {
+  242 |         await this.page.locator(locator).selectOption(value);
+  243 |     }
+  244 | 
+  245 |     // Advanced element interaction methods
+  246 |     /**
+  247 |      *
+  248 |      * @param role
+  249 |      * @param options
+  250 |      * @returns
+  251 |      */
+  252 |     async getByRole(
+  253 |         role: any,
+  254 |         options?: { name?: string; hidden?: boolean; exact?: boolean }
+  255 |     ): Promise<Locator> {
+  256 |         return this.page.getByRole(role, options);
+  257 |     }
+  258 |     /**
+  259 |      *
+  260 |      * @param label
+  261 |      * @returns
+  262 |      */
+  263 |     async getByLabel(
+  264 |         label: string,
+  265 |         options?: { name?: string; hidden?: boolean; exact?: boolean }
+  266 |     ): Promise<Locator> {
+  267 |         return this.page.getByLabel(label, options);
+  268 |     }
+  269 |     /**
+  270 |      *
+  271 |      * @param placeholder
+  272 |      * @returns
+  273 |      */
+  274 |     async getByPlaceholder(placeholder: string): Promise<Locator> {
+  275 |         return this.page.getByPlaceholder(placeholder);
+  276 |     }
+  277 |     /**
+```
