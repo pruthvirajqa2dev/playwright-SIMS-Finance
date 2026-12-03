@@ -1,0 +1,57 @@
+{
+  "generatedAt": "2026-12-03T10:02:02.608Z",
+  "pivotDate": "2026-11-26",
+  "beforeWindow": {
+    "from": "2026-11-02",
+    "to": "2026-11-25",
+    "runsAnalysed": 10
+  },
+  "afterWindow": {
+    "from": "2026-11-26",
+    "to": "2026-12-03",
+    "runsAnalysed": 4
+  },
+  "beforeEnvs": [
+    "UAT"
+  ],
+  "afterEnvs": [
+    "UAT"
+  ],
+  "overallVerdict": "Improved",
+  "regressions": [],
+  "improvements": [
+    {
+      "testTitle": "NML510 - Trial Balance Report @shard1",
+      "beforeFailureRate": 60,
+      "afterFailureRate": 25,
+      "beforeFlakyRate": 0,
+      "afterFlakyRate": 0,
+      "failureDelta": -35,
+      "flakyDelta": 0,
+      "verdict": "Improved",
+      "riskLevel": "High",
+      "errorSamplesBefore": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed  Locator: locator('*[id^=ui-id"
+      ],
+      "errorSamplesAfter": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed  Locator: locator('*[id^=ui-id"
+      ]
+    }
+  ],
+  "newFailures": [],
+  "resolvedFailures": [],
+  "actionItems": [
+    "Monitor the stability of the 'NML510 - Trial Balance Report' test for further improvements.",
+    "Investigate the factors contributing to the 35% reduction in failure rate.",
+    "Continue to track the performance of stable tests to ensure no regressions occur.",
+    "Review the error logs for the 'NML510 - Trial Balance Report' to identify any remaining issues.",
+    "Ensure consistent testing environments to maintain reliability in future runs."
+  ],
+  "executiveSummary": [
+    "The 'NML510 - Trial Balance Report' test improved from a 60% to 25% failure rate after the pivot on 2026-11-26.",
+    "One improvement was observed, while six tests remained stable with no changes in failure rates.",
+    "This improvement may indicate enhanced reliability in report generation processes for finance staff.",
+    "Continued monitoring of this test could reflect ongoing stability in financial reporting.",
+    "Further analysis of the test's performance may clarify the reasons behind the significant improvement."
+  ]
+}

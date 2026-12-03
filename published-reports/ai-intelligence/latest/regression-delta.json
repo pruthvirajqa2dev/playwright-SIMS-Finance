@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-02T05:34:06.277Z",
-  "pivotDate": "2026-11-25",
+  "generatedAt": "2026-12-03T10:02:02.608Z",
+  "pivotDate": "2026-11-26",
   "beforeWindow": {
     "from": "2026-11-02",
-    "to": "2026-11-24",
+    "to": "2026-11-25",
     "runsAnalysed": 10
   },
   "afterWindow": {
-    "from": "2026-11-25",
-    "to": "2026-12-02",
+    "from": "2026-11-26",
+    "to": "2026-12-03",
     "runsAnalysed": 4
   },
   "beforeEnvs": [
@@ -23,10 +23,10 @@
     {
       "testTitle": "NML510 - Trial Balance Report @shard1",
       "beforeFailureRate": 60,
-      "afterFailureRate": 50,
+      "afterFailureRate": 25,
       "beforeFlakyRate": 0,
       "afterFlakyRate": 0,
-      "failureDelta": -10,
+      "failureDelta": -35,
       "flakyDelta": 0,
       "verdict": "Improved",
       "riskLevel": "High",
@@ -42,16 +42,16 @@
   "resolvedFailures": [],
   "actionItems": [
     "Monitor the stability of the 'NML510 - Trial Balance Report' test for further improvements.",
-    "Investigate the cause of the high-risk designation despite the improvement.",
-    "Continue tracking failure rates in the UAT environment for future regressions.",
-    "Review the error messages for potential underlying issues that may resurface.",
-    "Ensure consistent test conditions to maintain the observed improvement."
+    "Investigate the factors contributing to the 35% reduction in failure rate.",
+    "Continue to track the performance of stable tests to ensure no regressions occur.",
+    "Review the error logs for the 'NML510 - Trial Balance Report' to identify any remaining issues.",
+    "Ensure consistent testing environments to maintain reliability in future runs."
   ],
   "executiveSummary": [
-    "The 'NML510 - Trial Balance Report' test improved from a 60% to 50% failure rate after the pivot on 2026-11-25.",
-    "One test showed improvement, while six tests remained stable with no changes in failure rates.",
-    "The observed pattern may indicate a positive trend in report generation reliability.",
-    "Continued monitoring is essential to ensure this improvement is sustained over time.",
-    "The high-risk designation suggests further investigation is warranted despite the improvement."
+    "The 'NML510 - Trial Balance Report' test improved from a 60% to 25% failure rate after the pivot on 2026-11-26.",
+    "One improvement was observed, while six tests remained stable with no changes in failure rates.",
+    "This improvement may indicate enhanced reliability in report generation processes for finance staff.",
+    "Continued monitoring of this test could reflect ongoing stability in financial reporting.",
+    "Further analysis of the test's performance may clarify the reasons behind the significant improvement."
   ]
 }
