@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T10:01:54.726Z",
+  "generatedAt": "2026-12-04T16:49:23.988Z",
   "runsAnalysed": 15,
   "runsWithIssues": 15,
   "reportBaseUrl": "https://pruthvirajqa2dev.github.io/playwright-SIMS-Finance/published-reports/",
@@ -12,8 +12,8 @@
       "passCount": 0,
       "failureRate": 100,
       "flakyRate": 0,
-      "avgDurationMs": 70889,
-      "lastSeen": "2026-12-03_09-57-42",
+      "avgDurationMs": 70619,
+      "lastSeen": "2026-12-04_16-44-23",
       "errorSamples": [
         "Error: locator.dblclick: Error: strict mode violation: locator('.esr_grid_sort_span').locator('..') resolved to 2 elements:     1) <div>…</div> aka lo"
       ],
@@ -23,23 +23,23 @@
       "runsByEnv": {
         "UAT": 15
       },
-      "lastFailureTimestamp": "2026-12-03_09-57-42"
+      "lastFailureTimestamp": "2026-12-04_16-44-23"
     },
     {
       "testTitle": "NML510 - Trial Balance Report @shard1",
       "totalRuns": 15,
-      "failureCount": 8,
+      "failureCount": 7,
       "flakyCount": 0,
-      "passCount": 7,
-      "failureRate": 53,
+      "passCount": 8,
+      "failureRate": 47,
       "flakyRate": 0,
-      "avgDurationMs": 191987,
-      "lastSeen": "2026-12-03_09-57-42",
+      "avgDurationMs": 179575,
+      "lastSeen": "2026-12-04_16-44-23",
       "errorSamples": [
         "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed  Locator: locator('*[id^=ui-id]').locator('text=\"Background "
       ],
       "failuresByEnv": {
-        "UAT": 8
+        "UAT": 7
       },
       "runsByEnv": {
         "UAT": 15
@@ -50,12 +50,12 @@
       "testTitle": "SIMS_TB_SCHOOL - XQuery Report - Execute @shard2",
       "totalRuns": 15,
       "failureCount": 0,
-      "flakyCount": 3,
-      "passCount": 12,
+      "flakyCount": 4,
+      "passCount": 11,
       "failureRate": 0,
-      "flakyRate": 20,
-      "avgDurationMs": 29975,
-      "lastSeen": "2026-12-03_09-57-42",
+      "flakyRate": 27,
+      "avgDurationMs": 30687,
+      "lastSeen": "2026-12-04_16-44-23",
       "errorSamples": [],
       "failuresByEnv": {},
       "runsByEnv": {
@@ -70,8 +70,8 @@
       "passCount": 14,
       "failureRate": 0,
       "flakyRate": 7,
-      "avgDurationMs": 128439,
-      "lastSeen": "2026-12-03_09-57-42",
+      "avgDurationMs": 120759,
+      "lastSeen": "2026-12-04_16-44-23",
       "errorSamples": [],
       "failuresByEnv": {},
       "runsByEnv": {
@@ -86,8 +86,8 @@
       "passCount": 15,
       "failureRate": 0,
       "flakyRate": 0,
-      "avgDurationMs": 10144,
-      "lastSeen": "2026-12-03_09-57-42",
+      "avgDurationMs": 10049,
+      "lastSeen": "2026-12-04_16-44-23",
       "errorSamples": [],
       "failuresByEnv": {},
       "runsByEnv": {
@@ -103,7 +103,7 @@
       "failureRate": 0,
       "flakyRate": 0,
       "avgDurationMs": 23109,
-      "lastSeen": "2026-12-03_09-57-42",
+      "lastSeen": "2026-12-04_16-44-23",
       "errorSamples": [],
       "failuresByEnv": {},
       "runsByEnv": {
@@ -118,8 +118,8 @@
       "passCount": 15,
       "failureRate": 0,
       "flakyRate": 0,
-      "avgDurationMs": 9194,
-      "lastSeen": "2026-12-03_09-57-42",
+      "avgDurationMs": 9117,
+      "lastSeen": "2026-12-04_16-44-23",
       "errorSamples": [],
       "failuresByEnv": {},
       "runsByEnv": {
@@ -137,32 +137,32 @@
       "mostFrequentError": "strict mode violation",
       "timeoutSuspected": false,
       "environmentSpecific": false,
-      "failureHypothesis": "The strict mode violation suggests a brittle selector issue due to multiple elements matching.",
-      "recommendation": "Refactor the selector to ensure it targets a unique element."
+      "failureHypothesis": "The strict mode violation suggests a brittle selector issue with the locator targeting multiple elements.",
+      "recommendation": "Review the locator strategy to ensure it targets a single element."
     },
     {
       "testTitle": "NML510 - Trial Balance Report @shard1",
       "stabilityLabel": "Unstable",
       "priority": "High",
-      "failureRate": 53,
+      "failureRate": 47,
       "flakyRate": 0,
-      "mostFrequentError": "Locator not visible",
+      "mostFrequentError": "none",
       "timeoutSuspected": false,
       "environmentSpecific": false,
-      "failureHypothesis": "The visibility issue may indicate timing problems or changes in the UI state.",
-      "recommendation": "Investigate timing issues and ensure the element is present before the assertion."
+      "failureHypothesis": "The high failure rate may indicate timing issues with the visibility of dynamic elements.",
+      "recommendation": "Investigate the timing of element rendering and adjust wait strategies."
     },
     {
       "testTitle": "SIMS_TB_SCHOOL - XQuery Report - Execute @shard2",
       "stabilityLabel": "Flaky",
       "priority": "Medium",
       "failureRate": 0,
-      "flakyRate": 20,
+      "flakyRate": 27,
       "mostFrequentError": "none",
       "timeoutSuspected": false,
       "environmentSpecific": false,
-      "failureHypothesis": "Flaky behaviour may suggest intermittent issues with the report execution process.",
-      "recommendation": "Monitor the test for further flaky behaviour and analyze execution logs."
+      "failureHypothesis": "Flaky behaviour suggests intermittent issues possibly related to backend response times.",
+      "recommendation": "Analyze backend performance during test execution to identify latency spikes."
     },
     {
       "testTitle": "RSS570 - Crystal Report @shard1",
@@ -173,8 +173,8 @@
       "mostFrequentError": "none",
       "timeoutSuspected": false,
       "environmentSpecific": false,
-      "failureHypothesis": "Flaky behaviour could reflect timing issues during report generation.",
-      "recommendation": "Review the report generation timing and consider adding waits."
+      "failureHypothesis": "Flaky behaviour may indicate timing issues with report generation.",
+      "recommendation": "Review report generation timing and adjust test waits accordingly."
     },
     {
       "testTitle": "Login and Logout @shard2",
@@ -186,7 +186,7 @@
       "timeoutSuspected": false,
       "environmentSpecific": false,
       "failureHypothesis": "No failures observed across profiled runs.",
-      "recommendation": "Continue monitoring for any potential future issues."
+      "recommendation": "Continue monitoring for any future anomalies."
     },
     {
       "testTitle": "File upload using SPC420 @shard2",
@@ -198,7 +198,7 @@
       "timeoutSuspected": false,
       "environmentSpecific": false,
       "failureHypothesis": "No failures observed across profiled runs.",
-      "recommendation": "Continue monitoring for any potential future issues."
+      "recommendation": "Continue monitoring for any future anomalies."
     },
     {
       "testTitle": "Help screen @shard2",
@@ -210,7 +210,7 @@
       "timeoutSuspected": false,
       "environmentSpecific": false,
       "failureHypothesis": "No failures observed across profiled runs.",
-      "recommendation": "Continue monitoring for any potential future issues."
+      "recommendation": "Continue monitoring for any future anomalies."
     }
   ],
   "coFailurePatterns": [
@@ -219,7 +219,7 @@
         "NML510 - Trial Balance Report @shard1",
         "RSS310Q - Attachments @shard2"
       ],
-      "occurrences": 8,
+      "occurrences": 7,
       "possibleCause": ""
     }
   ],
@@ -228,20 +228,18 @@
     "NML510 - Trial Balance Report @shard1"
   ],
   "actionItems": [
-    "Refactor selectors in unstable tests to improve reliability.",
-    "Investigate timing issues in NML510 to enhance visibility assertions.",
-    "Monitor flaky tests for patterns and analyze execution logs.",
-    "Review report generation timing in RSS570 and SIMS_TB_SCHOOL.",
-    "Continue to track stable tests for any emerging issues."
+    "Investigate locator strategies for RSS310Q to avoid strict mode violations.",
+    "Analyze timing issues in NML510 related to dynamic element visibility.",
+    "Review backend performance during XQuery and Crystal report tests.",
+    "Monitor for any anomalies in stable tests to ensure ongoing reliability."
   ],
   "executiveSummary": [
     "100% of runs for RSS310Q failed, indicating a critical issue.",
-    "53% failure rate observed for NML510, suggesting instability.",
-    "Two tests exhibited flaky behaviour, with rates of 20% and 7%.",
-    "Co-failure between NML510 and RSS310Q may indicate shared dependencies.",
-    "Stable tests showed no failures, but should be monitored for future issues.",
-    "Immediate focus needed on refactoring selectors and addressing timing issues.",
-    "Flaky tests require further analysis to prevent future disruptions.",
-    "Overall, significant risk exists in the current test suite performance."
+    "47% of runs for NML510 experienced failures, suggesting instability.",
+    "XQuery and Crystal report tests showed flaky behaviour in 27% and 7% of runs respectively.",
+    "Co-failure between NML510 and RSS310Q occurred in 46.67% of runs.",
+    "Stable tests showed no failures, indicating reliability in those areas.",
+    "Focus on improving locator strategies and timing issues to enhance test stability.",
+    "Monitoring backend performance during tests may provide further insights."
   ]
 }

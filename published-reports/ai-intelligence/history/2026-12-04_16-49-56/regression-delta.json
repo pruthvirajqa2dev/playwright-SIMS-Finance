@@ -1,0 +1,57 @@
+{
+  "generatedAt": "2026-12-04T16:49:32.444Z",
+  "pivotDate": "2026-11-27",
+  "beforeWindow": {
+    "from": "2026-11-03",
+    "to": "2026-11-26",
+    "runsAnalysed": 10
+  },
+  "afterWindow": {
+    "from": "2026-11-27",
+    "to": "2026-12-04",
+    "runsAnalysed": 4
+  },
+  "beforeEnvs": [
+    "UAT"
+  ],
+  "afterEnvs": [
+    "UAT"
+  ],
+  "overallVerdict": "Improved",
+  "regressions": [],
+  "improvements": [
+    {
+      "testTitle": "NML510 - Trial Balance Report @shard1",
+      "beforeFailureRate": 60,
+      "afterFailureRate": 25,
+      "beforeFlakyRate": 0,
+      "afterFlakyRate": 0,
+      "failureDelta": -35,
+      "flakyDelta": 0,
+      "verdict": "Improved",
+      "riskLevel": "High",
+      "errorSamplesBefore": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed  Locator: locator('*[id^=ui-id"
+      ],
+      "errorSamplesAfter": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed  Locator: locator('*[id^=ui-id"
+      ]
+    }
+  ],
+  "newFailures": [],
+  "resolvedFailures": [],
+  "actionItems": [
+    "Monitor the stability of the 'NML510 - Trial Balance Report' to ensure continued performance.",
+    "Investigate the factors contributing to the improvement in the Trial Balance Report.",
+    "Continue to track failure rates in the UAT environment for emerging patterns.",
+    "Review test cases for other reports to identify potential areas for improvement.",
+    "Ensure consistent test conditions across runs to maintain reliability."
+  ],
+  "executiveSummary": [
+    "The 'NML510 - Trial Balance Report' improved from a 60% to 25% failure rate after the pivot on 2026-11-27.",
+    "This improvement may indicate successful adjustments or fixes implemented in the recent code change.",
+    "Stable performance across 6 tests suggests a consistent testing environment in UAT.",
+    "Continued monitoring of the report's performance is recommended to ensure reliability.",
+    "No new failures were detected, indicating a positive trend in test stability."
+  ]
+}

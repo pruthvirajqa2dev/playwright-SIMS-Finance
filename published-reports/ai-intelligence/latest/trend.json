@@ -1,23 +1,29 @@
 {
-  "generatedAt": "2026-12-03T10:01:40.997Z",
+  "generatedAt": "2026-12-04T16:49:08.305Z",
   "runsAnalysed": 22,
   "weekendExcluded": 8,
   "dateRange": {
-    "from": "2026-11-02",
-    "to": "2026-12-03"
+    "from": "2026-11-03",
+    "to": "2026-12-04"
   },
-  "overallHealthScore": 60,
+  "overallHealthScore": 50,
   "trendDirection": "Improving",
   "successRate": 0,
-  "avgTestPassRate": 73,
-  "flakyRate": 18,
+  "avgTestPassRate": 75,
+  "flakyRate": 23,
   "byEnvironment": {
     "UAT": {
       "total": 22,
       "failures": 19,
-      "flaky": 4,
-      "avgSuccess": 66,
+      "flaky": 5,
+      "avgSuccess": 67,
       "runs": [
+        {
+          "timestamp": "2026-12-04_16-44-23",
+          "successRate": 86,
+          "flaky": true,
+          "isWeekend": false
+        },
         {
           "timestamp": "2026-12-03_09-57-42",
           "successRate": 86,
@@ -191,15 +197,15 @@
           "successRate": 71,
           "flaky": false,
           "isWeekend": false
-        },
-        {
-          "timestamp": "2026-11-02_18-01-51",
-          "successRate": 50,
-          "flaky": false,
-          "isWeekend": false
         }
       ],
       "failureRuns": [
+        {
+          "timestamp": "2026-12-04_16-44-23",
+          "successRate": 86,
+          "flaky": true,
+          "isWeekend": false
+        },
         {
           "timestamp": "2026-12-03_09-57-42",
           "successRate": 86,
@@ -307,15 +313,15 @@
           "successRate": 71,
           "flaky": false,
           "isWeekend": false
-        },
-        {
-          "timestamp": "2026-11-02_18-01-51",
-          "successRate": 50,
-          "flaky": false,
-          "isWeekend": false
         }
       ],
       "flakyRuns": [
+        {
+          "timestamp": "2026-12-04_16-44-23",
+          "successRate": 86,
+          "flaky": true,
+          "isWeekend": false
+        },
         {
           "timestamp": "2026-11-27_17-59-47",
           "successRate": 71,
@@ -412,48 +418,53 @@
   "patterns": [
     {
       "patternType": "Chronic Flakiness",
-      "description": "Four runs exhibited flaky tests, indicating potential instability in specific tests. This may affect overall reliability.",
-      "affectedRuns": 4,
+      "description": "5 runs exhibited flaky behaviour, indicating instability in certain tests. This affects overall reliability.",
+      "affectedRuns": 5,
       "severity": "Medium",
-      "recommendation": "Investigate the flaky tests to determine underlying causes and improve stability."
+      "recommendation": "Identify and stabilize the tests exhibiting flakiness."
     },
     {
-      "patternType": "Improving Trend",
-      "description": "The average success rate improved from 33% to 47% in the last 7 runs, suggesting a positive trend.",
+      "patternType": "Degrading Trend",
+      "description": "The average success rate improved from 33% to 47% over the last 7 runs, suggesting a positive trend.",
       "affectedRuns": 7,
       "severity": "Low",
-      "recommendation": "Continue monitoring to confirm if this trend persists in future runs."
+      "recommendation": "Continue monitoring to confirm sustained improvement."
     },
     {
       "patternType": "Recurring Outage",
-      "description": "Nineteen out of twenty-two runs had failures, indicating a recurring issue affecting test reliability.",
-      "affectedRuns": 19,
+      "description": "21 out of 22 runs experienced partial failures, indicating systemic issues affecting test reliability.",
+      "affectedRuns": 21,
       "severity": "High",
-      "recommendation": "Conduct a thorough review of the tests that consistently fail to identify root causes."
+      "recommendation": "Conduct a thorough review of the test suite to identify common failure points."
     }
   ],
   "riskPeriods": [
     {
-      "period": "2026-11-02 to 2026-11-23",
-      "description": "Fourteen consecutive runs recorded failures, indicating a significant risk period."
+      "period": "2026-11-03 to 2026-11-23",
+      "description": "13 consecutive runs recorded failures, indicating a significant risk period."
     },
     {
       "period": "2026-11-25 to 2026-11-30",
-      "description": "Three consecutive runs with failures suggest ongoing issues during this timeframe."
+      "description": "3 consecutive runs with failures suggest ongoing instability."
+    },
+    {
+      "period": "2026-12-02 to 2026-12-04",
+      "description": "3 consecutive runs with failures indicate a potential ongoing issue."
     }
   ],
   "actionItems": [
-    "Investigate flaky tests to improve reliability.",
-    "Analyze failure patterns from the last 14 runs.",
-    "Monitor the trend of success rates in upcoming runs.",
-    "Review test dependencies and configurations for potential issues.",
-    "Enhance logging to capture more detailed failure information."
+    "Investigate the tests with flaky behaviour to improve reliability.",
+    "Analyze failure patterns from the last 13 runs for commonalities.",
+    "Monitor the success rate closely to ensure the upward trend continues."
   ],
   "executiveSummary": [
-    "73% average test pass rate indicates significant room for improvement.",
-    "Nineteen runs experienced failures, suggesting systemic issues.",
-    "Four runs showed flaky tests, which may affect reliability.",
-    "Recent runs show an improving trend in success rates.",
-    "Ongoing investigation into failure patterns is necessary."
+    "21 out of 22 business-day runs had at least one test failure.",
+    "5 runs exhibited flaky behaviour, impacting reliability.",
+    "Average success rate improved from 33% to 47% in the last 7 runs.",
+    "13 consecutive runs recorded failures from November 3 to November 23.",
+    "3 consecutive runs with failures were noted on November 25 to November 30.",
+    "3 consecutive runs with failures occurred from December 2 to December 4.",
+    "Continued monitoring is essential to confirm the improvement trend.",
+    "Focus on stabilizing flaky tests to enhance overall test reliability."
   ]
 }
