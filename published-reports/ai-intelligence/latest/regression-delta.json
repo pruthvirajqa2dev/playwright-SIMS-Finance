@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-04T16:49:32.444Z",
-  "pivotDate": "2026-11-27",
+  "generatedAt": "2026-12-05T17:02:01.559Z",
+  "pivotDate": "2026-11-28",
   "beforeWindow": {
-    "from": "2026-11-03",
-    "to": "2026-11-26",
+    "from": "2026-11-04",
+    "to": "2026-11-27",
     "runsAnalysed": 10
   },
   "afterWindow": {
-    "from": "2026-11-27",
+    "from": "2026-11-30",
     "to": "2026-12-04",
-    "runsAnalysed": 4
+    "runsAnalysed": 3
   },
   "beforeEnvs": [
     "UAT"
@@ -19,39 +19,38 @@
   ],
   "overallVerdict": "Improved",
   "regressions": [],
-  "improvements": [
+  "improvements": [],
+  "newFailures": [],
+  "resolvedFailures": [
     {
       "testTitle": "NML510 - Trial Balance Report @shard1",
       "beforeFailureRate": 60,
-      "afterFailureRate": 25,
+      "afterFailureRate": 0,
       "beforeFlakyRate": 0,
       "afterFlakyRate": 0,
-      "failureDelta": -35,
+      "failureDelta": -60,
       "flakyDelta": 0,
-      "verdict": "Improved",
-      "riskLevel": "High",
+      "verdict": "Resolved",
+      "riskLevel": "Low",
       "errorSamplesBefore": [
         "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed  Locator: locator('*[id^=ui-id"
       ],
-      "errorSamplesAfter": [
-        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed  Locator: locator('*[id^=ui-id"
-      ]
+      "errorSamplesAfter": []
     }
   ],
-  "newFailures": [],
-  "resolvedFailures": [],
   "actionItems": [
-    "Monitor the stability of the 'NML510 - Trial Balance Report' to ensure continued performance.",
-    "Investigate the factors contributing to the improvement in the Trial Balance Report.",
-    "Continue to track failure rates in the UAT environment for emerging patterns.",
-    "Review test cases for other reports to identify potential areas for improvement.",
-    "Ensure consistent test conditions across runs to maintain reliability."
+    "Monitor the stability of the resolved 'NML510 - Trial Balance Report' test.",
+    "Continue to track failure rates in upcoming runs for potential regressions.",
+    "Investigate any environmental factors that may have contributed to previous failures.",
+    "Ensure thorough documentation of changes made prior to the pivot date.",
+    "Review test coverage to identify any gaps that may need addressing."
   ],
   "executiveSummary": [
-    "The 'NML510 - Trial Balance Report' improved from a 60% to 25% failure rate after the pivot on 2026-11-27.",
-    "This improvement may indicate successful adjustments or fixes implemented in the recent code change.",
-    "Stable performance across 6 tests suggests a consistent testing environment in UAT.",
-    "Continued monitoring of the report's performance is recommended to ensure reliability.",
-    "No new failures were detected, indicating a positive trend in test stability."
+    "1 resolved test was identified after the pivot date, improving from 60% to 0% failure rate.",
+    "No regressions or new failures were observed in the after window.",
+    "The stable tests indicate consistent performance in the UAT environment.",
+    "This improvement may suggest effective resolution of prior issues with the Trial Balance Report.",
+    "Continued monitoring is essential to maintain confidence in report generation for finance staff.",
+    "Future analysis should focus on any environmental factors affecting test outcomes."
   ]
 }
