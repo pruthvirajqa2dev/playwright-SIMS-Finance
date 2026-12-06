@@ -1,0 +1,56 @@
+{
+  "generatedAt": "2026-12-06T17:03:00.710Z",
+  "pivotDate": "2026-11-29",
+  "beforeWindow": {
+    "from": "2026-11-05",
+    "to": "2026-11-27",
+    "runsAnalysed": 10
+  },
+  "afterWindow": {
+    "from": "2026-11-30",
+    "to": "2026-12-04",
+    "runsAnalysed": 3
+  },
+  "beforeEnvs": [
+    "UAT"
+  ],
+  "afterEnvs": [
+    "UAT"
+  ],
+  "overallVerdict": "Improved",
+  "regressions": [],
+  "improvements": [],
+  "newFailures": [],
+  "resolvedFailures": [
+    {
+      "testTitle": "NML510 - Trial Balance Report @shard1",
+      "beforeFailureRate": 60,
+      "afterFailureRate": 0,
+      "beforeFlakyRate": 0,
+      "afterFlakyRate": 0,
+      "failureDelta": -60,
+      "flakyDelta": 0,
+      "verdict": "Resolved",
+      "riskLevel": "Low",
+      "errorSamplesBefore": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed  Locator: locator('*[id^=ui-id"
+      ],
+      "errorSamplesAfter": []
+    }
+  ],
+  "actionItems": [
+    "Monitor the stability of the resolved test to ensure continued success.",
+    "Investigate the context of the previous failures for the resolved test.",
+    "Continue to track failure rates in upcoming runs for early detection of issues."
+  ],
+  "executiveSummary": [
+    "1 resolved test was identified with a failure rate improvement of 60% to 0%.",
+    "6 tests remained stable with no change in failure rates post-pivot.",
+    "The improvement in 'NML510 - Trial Balance Report' suggests enhanced reliability.",
+    "This pattern may indicate successful adjustments made in the recent code change.",
+    "Improved stability could enhance report generation consistency for finance staff.",
+    "Continued monitoring is recommended to ensure the resolved test remains stable.",
+    "Further analysis of previous failure contexts may provide additional insights.",
+    "Tracking future runs will help maintain confidence in the testing process."
+  ]
+}
