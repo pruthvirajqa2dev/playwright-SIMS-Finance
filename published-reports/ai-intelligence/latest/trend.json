@@ -1,23 +1,29 @@
 {
-  "generatedAt": "2026-12-06T17:02:38.580Z",
+  "generatedAt": "2026-12-07T21:38:48.640Z",
   "runsAnalysed": 20,
   "weekendExcluded": 10,
   "dateRange": {
-    "from": "2026-11-05",
-    "to": "2026-12-04"
+    "from": "2026-11-06",
+    "to": "2026-12-07"
   },
   "overallHealthScore": 60,
   "trendDirection": "Improving",
   "successRate": 0,
-  "avgTestPassRate": 75,
+  "avgTestPassRate": 71,
   "flakyRate": 20,
   "byEnvironment": {
     "UAT": {
       "total": 20,
-      "failures": 17,
+      "failures": 16,
       "flaky": 4,
-      "avgSuccess": 66,
+      "avgSuccess": 63,
       "runs": [
+        {
+          "timestamp": "2026-12-07_21-34-21",
+          "successRate": 0,
+          "flaky": false,
+          "isWeekend": false
+        },
         {
           "timestamp": "2026-12-06_16-58-37",
           "successRate": 0,
@@ -191,12 +197,6 @@
           "successRate": 71,
           "flaky": false,
           "isWeekend": false
-        },
-        {
-          "timestamp": "2026-11-05_16-18-38",
-          "successRate": 67,
-          "flaky": false,
-          "isWeekend": false
         }
       ],
       "failureRuns": [
@@ -293,12 +293,6 @@
         {
           "timestamp": "2026-11-06_15-51-37",
           "successRate": 71,
-          "flaky": false,
-          "isWeekend": false
-        },
-        {
-          "timestamp": "2026-11-05_16-18-38",
-          "successRate": 67,
           "flaky": false,
           "isWeekend": false
         }
@@ -416,42 +410,45 @@
   "patterns": [
     {
       "patternType": "Chronic Flakiness",
-      "description": "4 runs exhibited flaky tests, indicating non-deterministic results that may affect reliability.",
+      "description": "20% of runs exhibited flaky tests, indicating instability in specific test cases.",
       "affectedRuns": 4,
       "severity": "Medium",
-      "recommendation": "Investigate the flaky tests to identify potential causes and improve stability."
+      "recommendation": "Identify and stabilize the tests exhibiting flaky behaviour."
     },
     {
       "patternType": "Failure Cluster",
-      "description": "11 consecutive runs from 2026-11-05 to 2026-11-23 recorded failures, suggesting a significant issue during this period.",
-      "affectedRuns": 11,
+      "description": "10 consecutive runs recorded failures from November 6 to November 23, indicating a significant issue during this period.",
+      "affectedRuns": 10,
       "severity": "High",
-      "recommendation": "Conduct a detailed analysis of the tests run during this period to identify common failure points."
+      "recommendation": "Investigate the root causes of failures during this cluster."
     },
     {
-      "patternType": "Improving Trend",
-      "description": "The average success rate improved from 33% to 37% in the last 7 runs, indicating a slight positive trend.",
+      "patternType": "Degrading Trend",
+      "description": "The average success rate improved slightly from 33% to 37% in the last 7 runs, but remains low overall.",
       "affectedRuns": 7,
-      "severity": "Low",
-      "recommendation": "Continue monitoring to see if this trend persists and investigate any contributing factors."
+      "severity": "Medium",
+      "recommendation": "Focus on improving test reliability to enhance overall success rates."
     }
   ],
   "riskPeriods": [
     {
-      "period": "2026-11-05 to 2026-11-23",
-      "description": "This period had 11 consecutive runs with failures, indicating a critical risk to application stability."
+      "period": "2026-11-06 to 2026-11-23",
+      "description": "This period experienced a significant cluster of failures, impacting overall test stability."
     }
   ],
   "actionItems": [
-    "Analyze the tests that failed during the 11-run cluster for common issues.",
-    "Investigate the causes of flaky tests to enhance test reliability.",
-    "Monitor the success rate trend closely for further improvements."
+    "Investigate the causes of the 10 consecutive failures from November 6 to November 23.",
+    "Stabilize tests exhibiting flaky behaviour to reduce overall instability.",
+    "Enhance monitoring and reporting on test execution to identify patterns earlier."
   ],
   "executiveSummary": [
-    "0% of business-day runs were fully passed with no failures or flakiness.",
-    "75% average test pass rate indicates a moderate level of stability.",
-    "17 out of 20 runs experienced some failures, with 11 consecutive runs showing issues.",
-    "4 runs exhibited flaky tests, which may affect overall reliability.",
-    "Recent runs show a slight improvement in success rates, increasing from 33% to 37%."
+    "0% of runs achieved full pass rates with no flakiness across 20 business-day runs.",
+    "71% average test pass rate indicates significant room for improvement.",
+    "16 out of 20 runs experienced some level of failure, highlighting instability.",
+    "10 consecutive runs with failures between November 6 and November 23 suggest a critical issue.",
+    "20% of runs showed flaky tests, indicating potential reliability concerns.",
+    "Recent runs show a slight improvement in success rates, but overall performance remains low.",
+    "Focus on identifying and addressing chronic flakiness in tests to enhance reliability.",
+    "Investigate failure clusters to understand underlying issues affecting test outcomes."
   ]
 }
