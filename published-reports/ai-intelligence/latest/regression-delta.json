@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-07T21:39:10.330Z",
-  "pivotDate": "2026-11-30",
+  "generatedAt": "2026-12-08T20:15:22.891Z",
+  "pivotDate": "2026-12-01",
   "beforeWindow": {
-    "from": "2026-11-06",
-    "to": "2026-11-27",
+    "from": "2026-11-09",
+    "to": "2026-11-30",
     "runsAnalysed": 10
   },
   "afterWindow": {
-    "from": "2026-11-30",
-    "to": "2026-12-07",
+    "from": "2026-12-02",
+    "to": "2026-12-08",
     "runsAnalysed": 3
   },
   "beforeEnvs": [
@@ -40,19 +40,16 @@
   ],
   "actionItems": [
     "Monitor the stability of the resolved 'NML510 - Trial Balance Report' test.",
-    "Continue to track failure rates in upcoming runs to ensure sustained improvement.",
-    "Investigate any potential environmental factors that may have contributed to previous failures.",
-    "Review the changes made prior to the pivot date for further insights.",
-    "Document the resolution process for future reference and knowledge sharing."
+    "Continue to track the performance of other stable tests for any emerging issues.",
+    "Investigate the conditions that led to the previous failures to prevent recurrence.",
+    "Ensure thorough documentation of the changes made prior to the pivot date.",
+    "Review test coverage to identify any potential gaps in financial reporting tests."
   ],
   "executiveSummary": [
-    "1 improvement was recorded in the testing period after the pivot date.",
-    "The 'NML510 - Trial Balance Report' test improved from a 60% failure rate to 0%.",
-    "No regressions or new failures were observed in the after window.",
-    "This improvement may indicate successful resolution of prior issues affecting the report.",
-    "Stable performance in 6 tests suggests overall reliability in the current environment.",
-    "Continued monitoring is recommended to ensure the improvement is maintained.",
-    "Further analysis of the resolution process could provide valuable insights.",
-    "No race conditions were detected, indicating a stable testing environment."
+    "One test, 'NML510 - Trial Balance Report', improved from 60% to 0% failure rate after the pivot.",
+    "This improvement suggests that recent changes may have addressed underlying issues.",
+    "Stable tests indicate consistent performance, which may enhance confidence in reporting accuracy.",
+    "Continued monitoring is recommended to ensure the resolution remains effective.",
+    "No regressions or new failures were observed, indicating a positive trend in test outcomes."
   ]
 }
