@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T20:15:22.891Z",
-  "pivotDate": "2026-12-01",
+  "generatedAt": "2026-12-09T23:19:13.237Z",
+  "pivotDate": "2026-12-02",
   "beforeWindow": {
     "from": "2026-11-09",
     "to": "2026-11-30",
@@ -8,7 +8,7 @@
   },
   "afterWindow": {
     "from": "2026-12-02",
-    "to": "2026-12-08",
+    "to": "2026-12-09",
     "runsAnalysed": 3
   },
   "beforeEnvs": [
@@ -39,17 +39,17 @@
     }
   ],
   "actionItems": [
-    "Monitor the stability of the resolved 'NML510 - Trial Balance Report' test.",
-    "Continue to track the performance of other stable tests for any emerging issues.",
-    "Investigate the conditions that led to the previous failures to prevent recurrence.",
-    "Ensure thorough documentation of the changes made prior to the pivot date.",
-    "Review test coverage to identify any potential gaps in financial reporting tests."
+    "Monitor the stability of the 'NML510 - Trial Balance Report' to ensure continued performance.",
+    "Investigate the conditions that led to the previous 60% failure rate.",
+    "Continue to track other tests for potential regressions in future runs.",
+    "Review the testing environment for consistency across runs.",
+    "Document the changes made prior to the pivot date for future reference."
   ],
   "executiveSummary": [
-    "One test, 'NML510 - Trial Balance Report', improved from 60% to 0% failure rate after the pivot.",
-    "This improvement suggests that recent changes may have addressed underlying issues.",
-    "Stable tests indicate consistent performance, which may enhance confidence in reporting accuracy.",
-    "Continued monitoring is recommended to ensure the resolution remains effective.",
-    "No regressions or new failures were observed, indicating a positive trend in test outcomes."
+    "1 resolved test was identified after the pivot date, improving from a 60% failure rate to 0%.",
+    "The 'NML510 - Trial Balance Report' showed a significant improvement with no flaky behaviour.",
+    "This improvement may indicate successful adjustments made to the report generation process.",
+    "Stable performance in 6 tests suggests overall reliability in the current testing environment.",
+    "Continued monitoring is recommended to ensure the resolution remains effective over time."
   ]
 }
