@@ -1,0 +1,55 @@
+{
+  "generatedAt": "2026-12-11T01:18:53.321Z",
+  "pivotDate": "2026-12-04",
+  "beforeWindow": {
+    "from": "2026-11-09",
+    "to": "2026-12-03",
+    "runsAnalysed": 10
+  },
+  "afterWindow": {
+    "from": "2026-12-04",
+    "to": "2026-12-11",
+    "runsAnalysed": 1
+  },
+  "beforeEnvs": [
+    "UAT"
+  ],
+  "afterEnvs": [
+    "UAT"
+  ],
+  "overallVerdict": "Improved",
+  "regressions": [],
+  "improvements": [],
+  "newFailures": [],
+  "resolvedFailures": [
+    {
+      "testTitle": "NML510 - Trial Balance Report @shard1",
+      "beforeFailureRate": 50,
+      "afterFailureRate": 0,
+      "beforeFlakyRate": 0,
+      "afterFlakyRate": 0,
+      "failureDelta": -50,
+      "flakyDelta": 0,
+      "verdict": "Resolved",
+      "riskLevel": "Low",
+      "errorSamplesBefore": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed  Locator: locator('*[id^=ui-id"
+      ],
+      "errorSamplesAfter": []
+    }
+  ],
+  "actionItems": [
+    "Continue monitoring the stability of the 'NML510 - Trial Balance Report' test.",
+    "Investigate the cause of the previous 50% failure rate to prevent future issues.",
+    "Ensure that other tests maintain their stable performance in upcoming runs.",
+    "Review any changes made prior to the pivot date for potential impacts.",
+    "Communicate improvements to stakeholders to reinforce confidence in the testing process."
+  ],
+  "executiveSummary": [
+    "1 resolved test was identified after the pivot date, improving from a 50% failure rate.",
+    "The 'NML510 - Trial Balance Report' test showed a complete recovery to 0% failure.",
+    "This improvement may indicate successful adjustments made to the report's functionality.",
+    "Stable performance in 6 tests suggests overall system reliability remains intact.",
+    "Continued monitoring is recommended to ensure no new issues arise in future tests."
+  ]
+}

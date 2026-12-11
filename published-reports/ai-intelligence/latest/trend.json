@@ -1,23 +1,29 @@
 {
-  "generatedAt": "2026-12-09T23:18:50.614Z",
-  "runsAnalysed": 21,
-  "weekendExcluded": 9,
+  "generatedAt": "2026-12-11T01:18:31.514Z",
+  "runsAnalysed": 22,
+  "weekendExcluded": 8,
   "dateRange": {
     "from": "2026-11-09",
-    "to": "2026-12-09"
+    "to": "2026-12-11"
   },
   "overallHealthScore": 45,
   "trendDirection": "Degrading",
   "successRate": 0,
-  "avgTestPassRate": 65,
-  "flakyRate": 19,
+  "avgTestPassRate": 62,
+  "flakyRate": 18,
   "byEnvironment": {
     "UAT": {
-      "total": 21,
+      "total": 22,
       "failures": 15,
       "flaky": 4,
-      "avgSuccess": 56,
+      "avgSuccess": 54,
       "runs": [
+        {
+          "timestamp": "2026-12-11_01-14-07",
+          "successRate": 0,
+          "flaky": false,
+          "isWeekend": false
+        },
         {
           "timestamp": "2026-12-09_23-14-39",
           "successRate": 0,
@@ -191,12 +197,6 @@
           "successRate": 86,
           "flaky": false,
           "isWeekend": false
-        },
-        {
-          "timestamp": "2026-11-08_14-55-03",
-          "successRate": 0,
-          "flaky": false,
-          "isWeekend": true
         }
       ],
       "failureRuns": [
@@ -383,70 +383,60 @@
       "environment": "UAT",
       "outcome": "ran-with-results",
       "successRate": 86
-    },
-    {
-      "timestamp": "2026-11-08_14-55-03",
-      "date": "2026-11-08",
-      "dayOfWeek": "Sunday",
-      "environment": "UAT",
-      "outcome": "zero-execution",
-      "successRate": 0
     }
   ],
   "patterns": [
     {
       "patternType": "Degrading Trend",
-      "description": "The average success rate dropped from 45% to 25% in the last 7 runs, indicating worsening stability.",
+      "description": "The average success rate dropped from 47% to 12% over the last 7 runs, indicating worsening stability.",
       "affectedRuns": 7,
       "severity": "High",
-      "recommendation": "Investigate the root causes of failures in the most recent runs."
+      "recommendation": "Investigate the tests that failed during the recent runs to identify potential issues."
     },
     {
       "patternType": "Recurring Outage",
-      "description": "15 out of 21 runs experienced failures, suggesting a systemic issue affecting test reliability.",
+      "description": "15 out of 22 runs experienced failures, indicating a significant number of partial failures across the testing period.",
       "affectedRuns": 15,
       "severity": "High",
-      "recommendation": "Conduct a thorough review of the tests that consistently fail."
+      "recommendation": "Conduct a thorough review of the tests that consistently fail to determine underlying causes."
     },
     {
       "patternType": "Chronic Flakiness",
-      "description": "4 runs exhibited flaky tests, indicating non-deterministic results that could affect overall reliability.",
+      "description": "4 runs exhibited flaky tests, suggesting instability in certain test cases that may require stabilization.",
       "affectedRuns": 4,
       "severity": "Medium",
-      "recommendation": "Identify and stabilize the tests exhibiting flaky behaviour."
-    },
-    {
-      "patternType": "Failure Cluster",
-      "description": "A cluster of 9 consecutive runs with failures occurred from November 9 to November 23, indicating a potential regression.",
-      "affectedRuns": 9,
-      "severity": "High",
-      "recommendation": "Analyze changes made during this period to identify potential regressions."
+      "recommendation": "Identify and stabilize the flaky tests to improve overall reliability."
     }
   ],
   "riskPeriods": [
     {
       "period": "2026-11-09 to 2026-11-23",
-      "description": "9 consecutive runs with failures suggest a significant risk period requiring investigation."
+      "description": "9 consecutive runs recorded failures, indicating a significant risk period for test reliability."
+    },
+    {
+      "period": "2026-11-25 to 2026-11-30",
+      "description": "3 consecutive runs with failures suggest ongoing issues that need addressing."
     },
     {
       "period": "2026-12-02 to 2026-12-07",
-      "description": "3 consecutive runs with failures indicate ongoing instability in the test suite."
+      "description": "Another 3 consecutive runs with failures highlight a persistent risk in this timeframe."
     }
   ],
   "actionItems": [
-    "Investigate the root causes of failures in the most recent runs.",
-    "Conduct a thorough review of the tests that consistently fail.",
-    "Identify and stabilize the tests exhibiting flaky behaviour.",
-    "Analyze changes made during the failure cluster period for potential regressions."
+    "Investigate the tests failing in the recent runs.",
+    "Stabilize flaky tests to reduce variability.",
+    "Analyze failure patterns for commonalities.",
+    "Review test dependencies and configurations.",
+    "Monitor trends closely for further degradation."
   ],
   "executiveSummary": [
-    "0% of business-day runs were fully passed with no failures or flakiness.",
-    "65% average test pass rate indicates significant instability in the test suite.",
-    "17 runs experienced partial failures, with 15 runs showing at least one test failure.",
-    "Average success rate dropped from 45% to 25% in the last 7 runs.",
-    "9 consecutive runs with failures occurred from November 9 to November 23.",
-    "4 runs exhibited flaky tests, suggesting non-deterministic results.",
-    "Ongoing failures may affect the reliability of financial reporting processes.",
-    "Focus on identifying root causes and stabilizing flaky tests to improve reliability."
+    "62% average test pass rate indicates significant instability.",
+    "15 out of 22 runs had failures, reflecting ongoing issues.",
+    "Recent runs show a drop from 47% to 12% success rate.",
+    "9 consecutive runs with failures observed from Nov 9 to Nov 23.",
+    "4 runs exhibited flaky tests, suggesting potential instability.",
+    "This pattern may indicate issues with specific test cases.",
+    "May affect the reliability of financial reporting processes.",
+    "Focus on identifying and addressing the root causes of failures."
   ]
 }

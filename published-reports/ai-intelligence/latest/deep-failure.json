@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T23:19:05.745Z",
+  "generatedAt": "2026-12-11T01:18:45.721Z",
   "runsAnalysed": 15,
   "runsWithIssues": 15,
   "reportBaseUrl": "https://pruthvirajqa2dev.github.io/playwright-SIMS-Finance/published-reports/",
@@ -138,7 +138,7 @@
       "timeoutSuspected": false,
       "environmentSpecific": false,
       "failureHypothesis": "The strict mode violation suggests a brittle selector issue due to multiple elements matching.",
-      "recommendation": "Review and refine the locator strategy to ensure unique element selection."
+      "recommendation": "Review the selector strategy to ensure it targets a unique element."
     },
     {
       "testTitle": "NML510 - Trial Balance Report @shard1",
@@ -149,8 +149,8 @@
       "mostFrequentError": "Locator not visible",
       "timeoutSuspected": false,
       "environmentSpecific": false,
-      "failureHypothesis": "The visibility issue may indicate timing problems or incorrect element targeting.",
-      "recommendation": "Investigate timing adjustments or locator accuracy for the visibility check."
+      "failureHypothesis": "The visibility failure may indicate timing issues or incorrect element targeting.",
+      "recommendation": "Investigate the timing of element rendering and adjust waits accordingly."
     },
     {
       "testTitle": "SIMS_TB_SCHOOL - XQuery Report - Execute @shard2",
@@ -161,8 +161,8 @@
       "mostFrequentError": "none",
       "timeoutSuspected": false,
       "environmentSpecific": false,
-      "failureHypothesis": "Flaky behaviour suggests intermittent timing issues or state dependencies.",
-      "recommendation": "Analyze execution timing and state management to reduce flakiness."
+      "failureHypothesis": "Flaky behaviour suggests intermittent issues possibly related to backend response times.",
+      "recommendation": "Monitor backend performance during test execution to identify patterns."
     },
     {
       "testTitle": "RSS570 - Crystal Report @shard1",
@@ -173,8 +173,8 @@
       "mostFrequentError": "none",
       "timeoutSuspected": false,
       "environmentSpecific": false,
-      "failureHypothesis": "Flaky behaviour may indicate timing issues or transient UI states.",
-      "recommendation": "Review timing and state handling to improve test reliability."
+      "failureHypothesis": "Flaky behaviour may indicate timing issues or UI rendering delays.",
+      "recommendation": "Consider adding explicit waits to stabilize the test execution."
     },
     {
       "testTitle": "Login and Logout @shard2",
@@ -186,7 +186,7 @@
       "timeoutSuspected": false,
       "environmentSpecific": false,
       "failureHypothesis": "No failures observed across profiled runs.",
-      "recommendation": "Continue monitoring for any changes in test performance."
+      "recommendation": "Continue monitoring for any future anomalies."
     },
     {
       "testTitle": "File upload using SPC420 @shard2",
@@ -198,7 +198,7 @@
       "timeoutSuspected": false,
       "environmentSpecific": false,
       "failureHypothesis": "No failures observed across profiled runs.",
-      "recommendation": "Continue monitoring for any changes in test performance."
+      "recommendation": "Continue monitoring for any future anomalies."
     },
     {
       "testTitle": "Help screen @shard2",
@@ -210,7 +210,7 @@
       "timeoutSuspected": false,
       "environmentSpecific": false,
       "failureHypothesis": "No failures observed across profiled runs.",
-      "recommendation": "Continue monitoring for any changes in test performance."
+      "recommendation": "Continue monitoring for any future anomalies."
     }
   ],
   "coFailurePatterns": [
@@ -228,20 +228,20 @@
     "NML510 - Trial Balance Report @shard1"
   ],
   "actionItems": [
-    "Refine locators for RSS310Q to avoid strict mode violations.",
-    "Investigate visibility issues in NML510 for potential timing adjustments.",
-    "Analyze execution timing for XQuery Report to reduce flakiness.",
-    "Review state management in Crystal Report tests to improve reliability.",
-    "Monitor stable tests for any emerging issues."
+    "Review selector strategy for RSS310Q to avoid strict mode violations.",
+    "Investigate timing issues in NML510 to improve visibility failures.",
+    "Monitor backend performance during SIMS_TB_SCHOOL tests for flakiness.",
+    "Add explicit waits in RSS570 to reduce flaky behaviour.",
+    "Continue monitoring stable tests for any future anomalies."
   ],
   "executiveSummary": [
     "100% of runs for RSS310Q failed, indicating a critical issue.",
-    "47% of runs for NML510 experienced failures, suggesting instability.",
-    "Two tests showed flaky behaviour, with rates of 27% and 7%.",
+    "47% of runs for NML510 failed, suggesting instability.",
+    "SIMS_TB_SCHOOL and RSS570 showed flaky behaviour with 27% and 7% respectively.",
     "Co-failure observed between NML510 and RSS310Q in 46.67% of runs.",
-    "May affect report generation consistency for finance staff.",
-    "Investigating locator strategies and timing could clarify issues.",
-    "Continued monitoring of stable tests is essential for reliability.",
-    "Focus on refining test strategies to enhance overall test stability."
+    "These patterns may indicate shared dependencies or timing issues.",
+    "Instability could affect report generation and data accuracy.",
+    "Focus on selector robustness and timing adjustments for improvement.",
+    "Monitoring backend performance may clarify flakiness in reports."
   ]
 }
