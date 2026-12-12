@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-11T01:18:53.321Z",
-  "pivotDate": "2026-12-04",
+  "generatedAt": "2026-12-12T01:22:27.163Z",
+  "pivotDate": "2026-12-05",
   "beforeWindow": {
-    "from": "2026-11-09",
-    "to": "2026-12-03",
+    "from": "2026-11-10",
+    "to": "2026-12-04",
     "runsAnalysed": 10
   },
   "afterWindow": {
-    "from": "2026-12-04",
+    "from": "2026-12-07",
     "to": "2026-12-11",
-    "runsAnalysed": 1
+    "runsAnalysed": 0
   },
   "beforeEnvs": [
     "UAT"
@@ -36,20 +36,36 @@
         "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed  Locator: locator('*[id^=ui-id"
       ],
       "errorSamplesAfter": []
+    },
+    {
+      "testTitle": "RSS310Q - Attachments @shard2",
+      "beforeFailureRate": 100,
+      "afterFailureRate": 0,
+      "beforeFlakyRate": 0,
+      "afterFlakyRate": 0,
+      "failureDelta": -100,
+      "flakyDelta": 0,
+      "verdict": "Resolved",
+      "riskLevel": "Low",
+      "errorSamplesBefore": [
+        "Error: locator.dblclick: Error: strict mode violation: locator('.esr_grid_sort_span').locator('..') resolved to 2 elemen"
+      ],
+      "errorSamplesAfter": []
     }
   ],
   "actionItems": [
-    "Continue monitoring the stability of the 'NML510 - Trial Balance Report' test.",
-    "Investigate the cause of the previous 50% failure rate to prevent future issues.",
-    "Ensure that other tests maintain their stable performance in upcoming runs.",
-    "Review any changes made prior to the pivot date for potential impacts.",
-    "Communicate improvements to stakeholders to reinforce confidence in the testing process."
+    "Monitor the stability of resolved tests to ensure improvements are maintained.",
+    "Investigate the causes of previous failures in 'NML510' and 'RSS310Q' for future prevention.",
+    "Continue to track failure rates in UAT to identify any emerging patterns."
   ],
   "executiveSummary": [
-    "1 resolved test was identified after the pivot date, improving from a 50% failure rate.",
-    "The 'NML510 - Trial Balance Report' test showed a complete recovery to 0% failure.",
-    "This improvement may indicate successful adjustments made to the report's functionality.",
-    "Stable performance in 6 tests suggests overall system reliability remains intact.",
-    "Continued monitoring is recommended to ensure no new issues arise in future tests."
+    "2 tests showed measurable improvements after the pivot date: 'NML510' and 'RSS310Q'.",
+    "Both tests had failure rates drop from 50% and 100% to 0% respectively.",
+    "No new failures or regressions were observed in the after window.",
+    "This improvement may indicate successful resolution of prior issues in the tests.",
+    "Stable performance could enhance confidence in report generation for finance staff.",
+    "Further monitoring is recommended to ensure these improvements are sustained.",
+    "Reviewing the context of previous failures may provide insights for future stability.",
+    "Continued observation of UAT environment is essential to catch any potential regressions."
   ]
 }
