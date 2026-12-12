@@ -1,0 +1,16 @@
+{
+  "generatedAt": "2026-12-12T23:55:29.145Z",
+  "workflowRunId": "49041487818",
+  "timestamp": "2026-12-12_23-55-29",
+  "sectionsAvailable": [
+    "api-intelligence",
+    "trend",
+    "deep-failure",
+    "regression-delta"
+  ],
+  "sectionsSkipped": {
+    "db-integrity": "mock/seed placeholder — no real data captured yet"
+  },
+  "traceCount": 175,
+  "endpointCount": 43
+}

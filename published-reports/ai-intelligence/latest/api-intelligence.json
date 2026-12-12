@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T01:22:36.566Z",
+  "generatedAt": "2026-12-12T23:55:15.083Z",
   "sessionId": "traces",
   "totalTraces": 175,
   "filteredTraces": 175,
@@ -1199,7 +1199,7 @@
   ],
   "workflowSequences": [
     {
-      "name": "User Authentication and Home Access",
+      "name": "User Authentication and Navigation",
       "testTitle": "Help screen @shard2",
       "steps": [
         {
@@ -1293,10 +1293,10 @@
       ],
       "totalDurationMs": 4226,
       "allSucceeded": true,
-      "description": "This workflow represents the user authentication process followed by accessing the home screen of the SIMS Finance application."
+      "description": "This sequence represents the user logging in and navigating to the SIMS Finance home screen."
     },
     {
-      "name": "User Login and Navigation",
+      "name": "User Login and Session Management",
       "testTitle": "Login and Logout @shard2",
       "steps": [
         {
@@ -1422,7 +1422,7 @@
       ],
       "totalDurationMs": 5744,
       "allSucceeded": true,
-      "description": "This sequence captures the user login process, navigation to the home screen, and subsequent logout actions."
+      "description": "This workflow captures the process of user login, session management, and navigating through the application."
     },
     {
       "name": "SPC420 File Upload Process",
@@ -1639,7 +1639,7 @@
       ],
       "totalDurationMs": 11478,
       "allSucceeded": true,
-      "description": "This workflow illustrates the steps involved in uploading a file using the SPC420 functionality within the SIMS Finance system."
+      "description": "This sequence illustrates the steps involved in uploading a file using the SPC420 functionality."
     },
     {
       "name": "XQuery Report Execution",
@@ -1776,7 +1776,7 @@
       ],
       "totalDurationMs": 7147,
       "allSucceeded": true,
-      "description": "This sequence details the execution of an XQuery report, including user authentication and navigation steps."
+      "description": "This workflow details the execution of an XQuery report within the SIMS Finance system."
     },
     {
       "name": "RSS310Q Report with Attachments",
@@ -1993,7 +1993,7 @@
       ],
       "totalDurationMs": 14649,
       "allSucceeded": true,
-      "description": "This workflow encompasses the process of generating the RSS310Q report and handling attachments."
+      "description": "This sequence represents generating the RSS310Q report along with its attachments."
     },
     {
       "name": "Crystal Report Generation",
@@ -2258,7 +2258,7 @@
       ],
       "totalDurationMs": 12435,
       "allSucceeded": true,
-      "description": "This sequence represents the generation of a Crystal report, including user authentication and navigation steps."
+      "description": "This workflow captures the steps taken to generate the RSS570 Crystal Report."
     },
     {
       "name": "Trial Balance Report Generation",
@@ -2659,7 +2659,7 @@
       ],
       "totalDurationMs": 16530,
       "allSucceeded": true,
-      "description": "This workflow captures the steps involved in generating a Trial Balance report, including multiple interactions with the budget management endpoints."
+      "description": "This sequence illustrates the process of generating the NML510 Trial Balance Report."
     }
   ],
   "byDomain": {
@@ -2771,34 +2771,34 @@
     {
       "type": "RepeatedCallWarning",
       "severity": "Medium",
-      "title": "High Frequency of Refresh Control Calls",
+      "title": "High Frequency of Refresh Calls",
       "description": "The endpoint POST /sfdemosite130/nml510_refresh_control.xml was called 23 times in a single test, indicating potential inefficiencies.",
       "endpoints": [
         "/sfdemosite130/nml510_refresh_control.xml"
       ],
-      "recommendation": "Investigate the necessity of multiple calls to this endpoint to optimize performance."
+      "recommendation": "Investigate the necessity of multiple refresh calls to optimize performance."
     },
     {
       "type": "UIAPIRelationship",
       "severity": "Info",
-      "title": "UI Actions Trigger API Calls",
-      "description": "User actions such as logging in and generating reports directly correlate with specific API calls, indicating a clear relationship.",
+      "title": "Login Triggers Multiple API Calls",
+      "description": "The login action correlates with multiple API calls, including authentication and user home retrieval.",
       "endpoints": [
         "/auth/esr.elogin",
-        "/sfdemosite130/simsfinance.home"
+        "/sfdemosite130/user_default.home"
       ],
-      "recommendation": "Document the UI-API interactions to enhance understanding of user workflows."
+      "recommendation": "Document the API sequence triggered by user login for better understanding."
     }
   ],
   "executiveSummary": [
     "• All tests executed successfully with no failures recorded.",
-    "• The highest latency observed was 2037ms for report header results.",
-    "• Multiple calls to the refresh control endpoint may indicate inefficiencies.",
-    "• User authentication processes are consistently followed across workflows.",
-    "• Report generation workflows are functioning as intended without errors.",
-    "• Investigating high-frequency API calls could improve system performance.",
-    "• Clear relationships between UI actions and API calls were observed.",
-    "• Overall, the system appears stable with effective report generation capabilities."
+    "• The highest latency observed was 14649 ms during the RSS310Q report generation.",
+    "• The POST /sfdemosite130/nml510_refresh_control.xml endpoint was called 23 times in one test.",
+    "• Multiple API calls are triggered during user login, indicating a complex authentication process.",
+    "• High frequency of refresh calls may suggest inefficiencies in the workflow.",
+    "• No failed endpoints were detected, indicating stable API performance.",
+    "• Continuous monitoring of API performance is recommended to ensure optimal user experience.",
+    "• Further analysis of the refresh call patterns could enhance system efficiency."
   ],
   "postmanCollection": null,
   "openApiPaths": null

@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-12T01:22:27.163Z",
+  "generatedAt": "2026-12-12T23:55:05.949Z",
   "pivotDate": "2026-12-05",
   "beforeWindow": {
-    "from": "2026-11-10",
+    "from": "2026-11-12",
     "to": "2026-12-04",
     "runsAnalysed": 10
   },
@@ -54,18 +54,20 @@
     }
   ],
   "actionItems": [
-    "Monitor the stability of resolved tests to ensure improvements are maintained.",
-    "Investigate the causes of previous failures in 'NML510' and 'RSS310Q' for future prevention.",
-    "Continue to track failure rates in UAT to identify any emerging patterns."
+    "Monitor the stability of resolved tests in future runs.",
+    "Investigate the changes made before the pivot date for insights.",
+    "Ensure consistent test environments to maintain reliability.",
+    "Document the resolutions for future reference and learning.",
+    "Communicate improvements to stakeholders to build confidence."
   ],
   "executiveSummary": [
-    "2 tests showed measurable improvements after the pivot date: 'NML510' and 'RSS310Q'.",
-    "Both tests had failure rates drop from 50% and 100% to 0% respectively.",
-    "No new failures or regressions were observed in the after window.",
-    "This improvement may indicate successful resolution of prior issues in the tests.",
-    "Stable performance could enhance confidence in report generation for finance staff.",
-    "Further monitoring is recommended to ensure these improvements are sustained.",
-    "Reviewing the context of previous failures may provide insights for future stability.",
-    "Continued observation of UAT environment is essential to catch any potential regressions."
+    "Two tests showed significant improvements: 'NML510 - Trial Balance Report' and 'RSS310Q - Attachments'.",
+    "Both tests had failure rates drop from 50% and 100% to 0% after the pivot date.",
+    "No regressions or new failures were observed in the after window.",
+    "The observed improvements may indicate successful fixes implemented prior to the pivot.",
+    "These changes could enhance report accuracy and attachment handling for finance staff.",
+    "Continued monitoring of these tests will help ensure ongoing stability.",
+    "Further analysis of pre-pivot issues may provide insights into the improvements.",
+    "Maintaining consistent environments is crucial for future testing reliability."
   ]
 }
