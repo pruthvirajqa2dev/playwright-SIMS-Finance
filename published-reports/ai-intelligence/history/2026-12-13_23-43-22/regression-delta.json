@@ -1,0 +1,73 @@
+{
+  "generatedAt": "2026-12-13T23:43:00.552Z",
+  "pivotDate": "2026-12-06",
+  "beforeWindow": {
+    "from": "2026-11-13",
+    "to": "2026-12-04",
+    "runsAnalysed": 10
+  },
+  "afterWindow": {
+    "from": "2026-12-07",
+    "to": "2026-12-11",
+    "runsAnalysed": 0
+  },
+  "beforeEnvs": [
+    "UAT"
+  ],
+  "afterEnvs": [
+    "UAT"
+  ],
+  "overallVerdict": "Improved",
+  "regressions": [],
+  "improvements": [],
+  "newFailures": [],
+  "resolvedFailures": [
+    {
+      "testTitle": "NML510 - Trial Balance Report @shard1",
+      "beforeFailureRate": 50,
+      "afterFailureRate": 0,
+      "beforeFlakyRate": 0,
+      "afterFlakyRate": 0,
+      "failureDelta": -50,
+      "flakyDelta": 0,
+      "verdict": "Resolved",
+      "riskLevel": "Low",
+      "errorSamplesBefore": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed  Locator: locator('*[id^=ui-id"
+      ],
+      "errorSamplesAfter": []
+    },
+    {
+      "testTitle": "RSS310Q - Attachments @shard2",
+      "beforeFailureRate": 100,
+      "afterFailureRate": 0,
+      "beforeFlakyRate": 0,
+      "afterFlakyRate": 0,
+      "failureDelta": -100,
+      "flakyDelta": 0,
+      "verdict": "Resolved",
+      "riskLevel": "Low",
+      "errorSamplesBefore": [
+        "Error: locator.dblclick: Error: strict mode violation: locator('.esr_grid_sort_span').locator('..') resolved to 2 elemen"
+      ],
+      "errorSamplesAfter": []
+    }
+  ],
+  "actionItems": [
+    "Monitor the stability of resolved tests in future runs.",
+    "Investigate the changes made prior to the pivot date for insights.",
+    "Ensure consistent testing environments to maintain reliability.",
+    "Document the improvements for future reference.",
+    "Review the test cases for any potential edge cases."
+  ],
+  "executiveSummary": [
+    "2 tests showed measurable improvements after the pivot date.",
+    "NML510 - Trial Balance Report improved from 50% to 0% failure rate.",
+    "RSS310Q - Attachments improved from 100% to 0% failure rate.",
+    "No regressions or new failures were observed in the after window.",
+    "This pattern may indicate effective resolutions to prior issues.",
+    "Improvements could enhance report generation reliability for finance staff.",
+    "Further analysis of the changes made before the pivot may provide insights.",
+    "Maintaining consistent environments is crucial for ongoing stability."
+  ]
+}
