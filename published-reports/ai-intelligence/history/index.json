@@ -1,6 +1,19 @@
 {
   "entries": [
     {
+      "timestamp": "2026-12-15_04-42-02",
+      "runId": "49463260831",
+      "generatedAt": "2026-12-15T04:42:02.579Z",
+      "sectionsAvailable": [
+        "api-intelligence",
+        "trend",
+        "deep-failure",
+        "regression-delta"
+      ],
+      "traceCount": 175,
+      "endpointCount": 43
+    },
+    {
       "timestamp": "2026-12-13_23-43-22",
       "runId": "49178925308",
       "generatedAt": "2026-12-13T23:43:22.788Z",
@@ -1148,19 +1161,6 @@
       "timestamp": "2026-09-15_13-23-33",
       "runId": "34973005248",
       "generatedAt": "2026-09-15T13:23:33.891Z",
-      "sectionsAvailable": [
-        "api-intelligence",
-        "trend",
-        "deep-failure",
-        "regression-delta"
-      ],
-      "traceCount": 175,
-      "endpointCount": 43
-    },
-    {
-      "timestamp": "2026-09-14_14-59-54",
-      "runId": "34857393209",
-      "generatedAt": "2026-09-14T14:59:54.144Z",
       "sectionsAvailable": [
         "api-intelligence",
         "trend",
