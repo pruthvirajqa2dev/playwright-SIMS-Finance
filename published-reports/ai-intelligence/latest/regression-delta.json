@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-15T04:41:37.555Z",
-  "pivotDate": "2026-12-08",
+  "generatedAt": "2026-12-16T03:39:27.961Z",
+  "pivotDate": "2026-12-09",
   "beforeWindow": {
     "from": "2026-11-16",
-    "to": "2026-12-07",
+    "to": "2026-12-08",
     "runsAnalysed": 10
   },
   "afterWindow": {
-    "from": "2026-12-08",
-    "to": "2026-12-15",
-    "runsAnalysed": 1
+    "from": "2026-12-09",
+    "to": "2026-12-16",
+    "runsAnalysed": 2
   },
   "beforeEnvs": [
     "UAT"
@@ -17,41 +17,23 @@
   "afterEnvs": [
     "UAT"
   ],
-  "overallVerdict": "Regressed",
-  "regressions": [
-    {
-      "testTitle": "NML510 - Trial Balance Report @shard1",
-      "beforeFailureRate": 50,
-      "afterFailureRate": 100,
-      "beforeFlakyRate": 0,
-      "afterFlakyRate": 0,
-      "failureDelta": 50,
-      "flakyDelta": 0,
-      "verdict": "Regressed",
-      "riskLevel": "Critical",
-      "errorSamplesBefore": [
-        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed  Locator: locator('*[id^=ui-id"
-      ],
-      "errorSamplesAfter": [
-        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed  Locator: locator('*[id^=ui-id"
-      ]
-    }
-  ],
+  "overallVerdict": "Neutral",
+  "regressions": [],
   "improvements": [],
   "newFailures": [],
   "resolvedFailures": [],
   "actionItems": [
-    "Investigate the cause of the 100% failure rate for 'NML510 - Trial Balance Report'.",
-    "Review changes made around the pivot date of 2026-12-08.",
-    "Analyze the locator visibility issue reported in both pre and post-pivot runs.",
-    "Assess if any shared dependencies may have contributed to the regression.",
-    "Monitor for any further instability in the UAT environment."
+    "Continue monitoring test stability in UAT environment.",
+    "Review test cases for potential improvements.",
+    "Ensure consistent test execution practices.",
+    "Maintain documentation of test results for future reference.",
+    "Prepare for upcoming changes that may impact test outcomes."
   ],
   "executiveSummary": [
-    "100% failure rate observed for 'NML510 - Trial Balance Report' after the pivot date.",
-    "This regression suggests a potential issue with the report's visibility locator.",
-    "May affect the accuracy of financial reporting for users relying on this report.",
-    "Further investigation into the locator's functionality is recommended.",
-    "No improvements were noted, indicating a need for immediate attention."
+    "No regressions or new failures were observed after the pivot date.",
+    "All 7 tests remained stable with no change in failure rates.",
+    "This stability suggests a consistent testing environment during the analysis period.",
+    "Continued monitoring may help identify future trends or issues.",
+    "No race conditions were detected, indicating reliable test execution."
   ]
 }
