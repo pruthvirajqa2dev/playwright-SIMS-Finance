@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T03:39:27.961Z",
+  "generatedAt": "2026-12-16T18:50:37.801Z",
   "pivotDate": "2026-12-09",
   "beforeWindow": {
     "from": "2026-11-16",
@@ -9,7 +9,7 @@
   "afterWindow": {
     "from": "2026-12-09",
     "to": "2026-12-16",
-    "runsAnalysed": 2
+    "runsAnalysed": 3
   },
   "beforeEnvs": [
     "UAT"
@@ -17,23 +17,41 @@
   "afterEnvs": [
     "UAT"
   ],
-  "overallVerdict": "Neutral",
+  "overallVerdict": "Improved",
   "regressions": [],
-  "improvements": [],
+  "improvements": [
+    {
+      "testTitle": "NML510 - Trial Balance Report @shard1",
+      "beforeFailureRate": 50,
+      "afterFailureRate": 33,
+      "beforeFlakyRate": 0,
+      "afterFlakyRate": 0,
+      "failureDelta": -17,
+      "flakyDelta": 0,
+      "verdict": "Improved",
+      "riskLevel": "High",
+      "errorSamplesBefore": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed  Locator: locator('*[id^=ui-id"
+      ],
+      "errorSamplesAfter": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed  Locator: locator('*[id^=ui-id"
+      ]
+    }
+  ],
   "newFailures": [],
   "resolvedFailures": [],
   "actionItems": [
-    "Continue monitoring test stability in UAT environment.",
-    "Review test cases for potential improvements.",
-    "Ensure consistent test execution practices.",
-    "Maintain documentation of test results for future reference.",
-    "Prepare for upcoming changes that may impact test outcomes."
+    "Monitor the stability of the 'NML510 - Trial Balance Report' test for further improvements.",
+    "Investigate the remaining stable tests for potential enhancements.",
+    "Continue tracking failure rates in the UAT environment for future regressions.",
+    "Review the impact of recent changes on report generation processes.",
+    "Ensure consistent test conditions across all runs to maintain reliability."
   ],
   "executiveSummary": [
-    "No regressions or new failures were observed after the pivot date.",
-    "All 7 tests remained stable with no change in failure rates.",
-    "This stability suggests a consistent testing environment during the analysis period.",
-    "Continued monitoring may help identify future trends or issues.",
-    "No race conditions were detected, indicating reliable test execution."
+    "The 'NML510 - Trial Balance Report' test improved from a 50% to 33% failure rate after the pivot on 2026-12-09.",
+    "One test showed improvement while six tests remained stable, indicating a positive trend.",
+    "The observed pattern may suggest enhancements in the report generation process.",
+    "This improvement could lead to increased reliability in financial reporting for staff.",
+    "Further monitoring of test stability is recommended to ensure continued performance."
   ]
 }
