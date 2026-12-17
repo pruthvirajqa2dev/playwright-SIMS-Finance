@@ -1,23 +1,29 @@
 {
-  "generatedAt": "2026-12-16T18:50:16.150Z",
+  "generatedAt": "2026-12-17T15:11:24.954Z",
   "runsAnalysed": 21,
   "weekendExcluded": 9,
   "dateRange": {
-    "from": "2026-11-16",
-    "to": "2026-12-16"
+    "from": "2026-11-17",
+    "to": "2026-12-17"
   },
   "overallHealthScore": 50,
   "trendDirection": "Improving",
   "successRate": 0,
   "avgTestPassRate": 53,
-  "flakyRate": 14,
+  "flakyRate": 19,
   "byEnvironment": {
     "UAT": {
       "total": 21,
       "failures": 14,
-      "flaky": 3,
+      "flaky": 4,
       "avgSuccess": 53,
       "runs": [
+        {
+          "timestamp": "2026-12-17_15-06-48",
+          "successRate": 86,
+          "flaky": true,
+          "isWeekend": false
+        },
         {
           "timestamp": "2026-12-16_18-45-29",
           "successRate": 86,
@@ -191,15 +197,15 @@
           "successRate": 71,
           "flaky": true,
           "isWeekend": false
-        },
-        {
-          "timestamp": "2026-11-16_18-03-16",
-          "successRate": 86,
-          "flaky": false,
-          "isWeekend": false
         }
       ],
       "failureRuns": [
+        {
+          "timestamp": "2026-12-17_15-06-48",
+          "successRate": 86,
+          "flaky": true,
+          "isWeekend": false
+        },
         {
           "timestamp": "2026-12-16_18-45-29",
           "successRate": 86,
@@ -277,15 +283,15 @@
           "successRate": 71,
           "flaky": true,
           "isWeekend": false
-        },
-        {
-          "timestamp": "2026-11-16_18-03-16",
-          "successRate": 86,
-          "flaky": false,
-          "isWeekend": false
         }
       ],
       "flakyRuns": [
+        {
+          "timestamp": "2026-12-17_15-06-48",
+          "successRate": 86,
+          "flaky": true,
+          "isWeekend": false
+        },
         {
           "timestamp": "2026-12-04_16-44-23",
           "successRate": 86,
@@ -384,53 +390,49 @@
   "patterns": [
     {
       "patternType": "Chronic Flakiness",
-      "description": "3 runs exhibited flaky tests, indicating potential instability in specific test cases.",
-      "affectedRuns": 3,
+      "description": "4 runs exhibited flaky tests, indicating instability in specific test cases. This could affect overall reliability.",
+      "affectedRuns": 4,
       "severity": "Medium",
-      "recommendation": "Investigate the flaky tests to identify underlying issues."
-    },
-    {
-      "patternType": "Recurring Outage",
-      "description": "14 runs recorded failures, suggesting a persistent issue affecting test stability.",
-      "affectedRuns": 14,
-      "severity": "High",
-      "recommendation": "Conduct a thorough review of the tests that consistently fail."
+      "recommendation": "Identify and stabilize the flaky tests to improve overall test reliability."
     },
     {
       "patternType": "Improving Trend",
-      "description": "The average success rate improved from 25% to 35% in the last 7 runs.",
+      "description": "The average success rate improved from 12% to 47% in the last 7 runs, suggesting a positive trend.",
       "affectedRuns": 7,
       "severity": "Low",
-      "recommendation": "Continue monitoring to confirm this positive trend."
+      "recommendation": "Continue monitoring to ensure this trend persists and investigate any contributing factors."
+    },
+    {
+      "patternType": "Recurring Outage",
+      "description": "14 runs experienced partial failures, indicating a recurring issue that needs addressing.",
+      "affectedRuns": 14,
+      "severity": "High",
+      "recommendation": "Conduct a thorough review of the tests failing to identify common failure points."
     }
   ],
   "riskPeriods": [
     {
-      "period": "2026-11-16 to 2026-11-23",
-      "description": "5 consecutive runs experienced failures, indicating a potential issue during this period."
+      "period": "2026-11-17 to 2026-11-23",
+      "description": "4 consecutive runs recorded failures, indicating a potential systemic issue during this period."
     },
     {
-      "period": "2026-12-02 to 2026-12-07",
-      "description": "3 consecutive runs with failures suggest ongoing instability."
-    },
-    {
-      "period": "2026-12-15 to 2026-12-16",
-      "description": "3 consecutive runs with failures indicate a recent risk period."
+      "period": "2026-12-15 to 2026-12-17",
+      "description": "4 consecutive runs with failures suggest ongoing instability that requires immediate attention."
     }
   ],
   "actionItems": [
     "Investigate flaky tests to reduce instability.",
-    "Review tests failing during identified risk periods.",
-    "Monitor the trend for further improvements in success rates."
+    "Analyze failure patterns from the last 14 runs.",
+    "Monitor the trend of success rates closely for further improvements."
   ],
   "executiveSummary": [
-    "0% of runs were fully passed with no failures or flakiness.",
-    "14 out of 21 runs experienced test failures, indicating instability.",
-    "The average test pass rate improved from 25% to 35% recently.",
-    "3 runs showed flaky behaviour, suggesting potential issues.",
-    "5 consecutive runs had failures from 2026-11-16 to 2026-11-23.",
-    "Recent runs indicate a pattern of recurring failures.",
-    "May affect the reliability of financial reporting processes.",
-    "Further analysis of failure patterns is recommended."
+    "0% of business-day runs were fully passed with no failures or flakiness.",
+    "14 out of 21 runs experienced partial failures, indicating significant instability.",
+    "The average test pass rate improved from 12% to 47% in the last 7 runs.",
+    "4 runs showed flaky tests, which may affect overall reliability.",
+    "4 consecutive runs with failures were observed on two separate occasions.",
+    "This pattern suggests potential systemic issues that require investigation.",
+    "Continued monitoring is essential to ensure the positive trend in success rates.",
+    "Focus on stabilizing flaky tests and analyzing failure patterns for improvement."
   ]
 }

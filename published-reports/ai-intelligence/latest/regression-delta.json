@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-16T18:50:37.801Z",
-  "pivotDate": "2026-12-09",
+  "generatedAt": "2026-12-17T15:11:48.836Z",
+  "pivotDate": "2026-12-10",
   "beforeWindow": {
-    "from": "2026-11-16",
-    "to": "2026-12-08",
+    "from": "2026-11-17",
+    "to": "2026-12-09",
     "runsAnalysed": 10
   },
   "afterWindow": {
-    "from": "2026-12-09",
-    "to": "2026-12-16",
-    "runsAnalysed": 3
+    "from": "2026-12-11",
+    "to": "2026-12-17",
+    "runsAnalysed": 4
   },
   "beforeEnvs": [
     "UAT"
@@ -23,11 +23,11 @@
     {
       "testTitle": "NML510 - Trial Balance Report @shard1",
       "beforeFailureRate": 50,
-      "afterFailureRate": 33,
+      "afterFailureRate": 25,
       "beforeFlakyRate": 0,
-      "afterFlakyRate": 0,
-      "failureDelta": -17,
-      "flakyDelta": 0,
+      "afterFlakyRate": 25,
+      "failureDelta": -25,
+      "flakyDelta": 25,
       "verdict": "Improved",
       "riskLevel": "High",
       "errorSamplesBefore": [
@@ -41,17 +41,20 @@
   "newFailures": [],
   "resolvedFailures": [],
   "actionItems": [
-    "Monitor the stability of the 'NML510 - Trial Balance Report' test for further improvements.",
-    "Investigate the remaining stable tests for potential enhancements.",
-    "Continue tracking failure rates in the UAT environment for future regressions.",
-    "Review the impact of recent changes on report generation processes.",
-    "Ensure consistent test conditions across all runs to maintain reliability."
+    "Monitor the flaky behaviour of 'NML510 - Trial Balance Report @shard1' closely.",
+    "Investigate the timing issues that may have caused the new flakiness.",
+    "Continue to track the performance of stable tests for any future regressions.",
+    "Review the changes made around the pivot date for potential impacts.",
+    "Ensure thorough testing in UAT before future deployments."
   ],
   "executiveSummary": [
-    "The 'NML510 - Trial Balance Report' test improved from a 50% to 33% failure rate after the pivot on 2026-12-09.",
-    "One test showed improvement while six tests remained stable, indicating a positive trend.",
-    "The observed pattern may suggest enhancements in the report generation process.",
-    "This improvement could lead to increased reliability in financial reporting for staff.",
-    "Further monitoring of test stability is recommended to ensure continued performance."
+    "1 improvement was observed in the 'NML510 - Trial Balance Report @shard1' test after the pivot date.",
+    "The failure rate decreased from 50% to 25%, but a new flaky behaviour was detected at 25%.",
+    "This pattern may indicate timing issues affecting the visibility of UI elements.",
+    "Flaky behaviour could reflect instability in the test environment or dependencies.",
+    "May affect the reliability of financial reporting for users relying on this report.",
+    "Further analysis of the test's execution timing may provide insight into the flakiness.",
+    "Monitoring the test's performance in UAT is crucial to prevent future issues.",
+    "Reviewing the changes made prior to the pivot date may clarify the observed patterns."
   ]
 }

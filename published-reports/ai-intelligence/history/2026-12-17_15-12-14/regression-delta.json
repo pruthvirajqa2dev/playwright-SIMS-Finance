@@ -1,0 +1,60 @@
+{
+  "generatedAt": "2026-12-17T15:11:48.836Z",
+  "pivotDate": "2026-12-10",
+  "beforeWindow": {
+    "from": "2026-11-17",
+    "to": "2026-12-09",
+    "runsAnalysed": 10
+  },
+  "afterWindow": {
+    "from": "2026-12-11",
+    "to": "2026-12-17",
+    "runsAnalysed": 4
+  },
+  "beforeEnvs": [
+    "UAT"
+  ],
+  "afterEnvs": [
+    "UAT"
+  ],
+  "overallVerdict": "Improved",
+  "regressions": [],
+  "improvements": [
+    {
+      "testTitle": "NML510 - Trial Balance Report @shard1",
+      "beforeFailureRate": 50,
+      "afterFailureRate": 25,
+      "beforeFlakyRate": 0,
+      "afterFlakyRate": 25,
+      "failureDelta": -25,
+      "flakyDelta": 25,
+      "verdict": "Improved",
+      "riskLevel": "High",
+      "errorSamplesBefore": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed  Locator: locator('*[id^=ui-id"
+      ],
+      "errorSamplesAfter": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed  Locator: locator('*[id^=ui-id"
+      ]
+    }
+  ],
+  "newFailures": [],
+  "resolvedFailures": [],
+  "actionItems": [
+    "Monitor the flaky behaviour of 'NML510 - Trial Balance Report @shard1' closely.",
+    "Investigate the timing issues that may have caused the new flakiness.",
+    "Continue to track the performance of stable tests for any future regressions.",
+    "Review the changes made around the pivot date for potential impacts.",
+    "Ensure thorough testing in UAT before future deployments."
+  ],
+  "executiveSummary": [
+    "1 improvement was observed in the 'NML510 - Trial Balance Report @shard1' test after the pivot date.",
+    "The failure rate decreased from 50% to 25%, but a new flaky behaviour was detected at 25%.",
+    "This pattern may indicate timing issues affecting the visibility of UI elements.",
+    "Flaky behaviour could reflect instability in the test environment or dependencies.",
+    "May affect the reliability of financial reporting for users relying on this report.",
+    "Further analysis of the test's execution timing may provide insight into the flakiness.",
+    "Monitoring the test's performance in UAT is crucial to prevent future issues.",
+    "Reviewing the changes made prior to the pivot date may clarify the observed patterns."
+  ]
+}
