@@ -1,0 +1,60 @@
+{
+  "generatedAt": "2026-12-19T14:04:37.842Z",
+  "pivotDate": "2026-12-12",
+  "beforeWindow": {
+    "from": "2026-11-19",
+    "to": "2026-12-11",
+    "runsAnalysed": 8
+  },
+  "afterWindow": {
+    "from": "2026-12-15",
+    "to": "2026-12-18",
+    "runsAnalysed": 4
+  },
+  "beforeEnvs": [
+    "UAT"
+  ],
+  "afterEnvs": [
+    "UAT"
+  ],
+  "overallVerdict": "Improved",
+  "regressions": [],
+  "improvements": [
+    {
+      "testTitle": "NML510 - Trial Balance Report @shard1",
+      "beforeFailureRate": 38,
+      "afterFailureRate": 25,
+      "beforeFlakyRate": 0,
+      "afterFlakyRate": 25,
+      "failureDelta": -13,
+      "flakyDelta": 25,
+      "verdict": "Improved",
+      "riskLevel": "High",
+      "errorSamplesBefore": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed  Locator: locator('*[id^=ui-id"
+      ],
+      "errorSamplesAfter": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed  Locator: locator('*[id^=ui-id"
+      ]
+    }
+  ],
+  "newFailures": [],
+  "resolvedFailures": [],
+  "actionItems": [
+    "Investigate the cause of the improvement in 'NML510 - Trial Balance Report' with a focus on the new flaky behaviour.",
+    "Monitor the flaky rate of 'NML510 - Trial Balance Report' to ensure it stabilizes.",
+    "Review the changes made around the pivot date for potential impacts on test reliability.",
+    "Conduct a deeper analysis of the test environment to identify any contributing factors.",
+    "Ensure consistent reporting on test performance to track future trends."
+  ],
+  "executiveSummary": [
+    "1 improvement was observed in the 'NML510 - Trial Balance Report' with a failure rate drop from 38% to 25%.",
+    "The test now exhibits 25% flaky behaviour, which was previously stable at 0%.",
+    "This pattern may indicate a timing issue introduced by recent changes.",
+    "Flaky behaviour could reflect instability in the test environment or dependencies.",
+    "May affect the reliability of financial reporting for users relying on the trial balance.",
+    "Further analysis of the new flaky behaviour may provide insight into its causes.",
+    "Monitoring the test's performance over the next few cycles is recommended.",
+    "Reviewing the test environment setup could clarify the observed patterns."
+  ]
+}
