@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T14:17:38.379Z",
+  "generatedAt": "2026-12-21T17:46:17.409Z",
   "runsAnalysed": 11,
   "runsWithIssues": 11,
   "reportBaseUrl": "https://pruthvirajqa2dev.github.io/playwright-SIMS-Finance/published-reports/",
@@ -12,8 +12,8 @@
       "passCount": 0,
       "failureRate": 100,
       "flakyRate": 0,
-      "avgDurationMs": 71550,
-      "lastSeen": "2026-12-17_15-06-48",
+      "avgDurationMs": 72539,
+      "lastSeen": "2026-12-21_17-42-07",
       "errorSamples": [
         "Error: locator.dblclick: Error: strict mode violation: locator('.esr_grid_sort_span').locator('..') resolved to 2 elements:     1) <div>…</div> aka lo"
       ],
@@ -23,23 +23,23 @@
       "runsByEnv": {
         "UAT": 11
       },
-      "lastFailureTimestamp": "2026-12-17_15-06-48"
+      "lastFailureTimestamp": "2026-12-21_17-42-07"
     },
     {
       "testTitle": "NML510 - Trial Balance Report @shard1",
       "totalRuns": 11,
-      "failureCount": 4,
+      "failureCount": 3,
       "flakyCount": 1,
-      "passCount": 6,
-      "failureRate": 36,
+      "passCount": 7,
+      "failureRate": 27,
       "flakyRate": 9,
-      "avgDurationMs": 195984,
-      "lastSeen": "2026-12-17_15-06-48",
+      "avgDurationMs": 190669,
+      "lastSeen": "2026-12-21_17-42-07",
       "errorSamples": [
         "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed  Locator: locator('*[id^=ui-id]').locator('text=\"Background "
       ],
       "failuresByEnv": {
-        "UAT": 4
+        "UAT": 3
       },
       "runsByEnv": {
         "UAT": 11
@@ -54,8 +54,8 @@
       "passCount": 9,
       "failureRate": 0,
       "flakyRate": 18,
-      "avgDurationMs": 17154,
-      "lastSeen": "2026-12-17_15-06-48",
+      "avgDurationMs": 17252,
+      "lastSeen": "2026-12-21_17-42-07",
       "errorSamples": [],
       "failuresByEnv": {},
       "runsByEnv": {
@@ -70,8 +70,8 @@
       "passCount": 11,
       "failureRate": 0,
       "flakyRate": 0,
-      "avgDurationMs": 75823,
-      "lastSeen": "2026-12-17_15-06-48",
+      "avgDurationMs": 66332,
+      "lastSeen": "2026-12-21_17-42-07",
       "errorSamples": [],
       "failuresByEnv": {},
       "runsByEnv": {
@@ -86,8 +86,8 @@
       "passCount": 11,
       "failureRate": 0,
       "flakyRate": 0,
-      "avgDurationMs": 9526,
-      "lastSeen": "2026-12-17_15-06-48",
+      "avgDurationMs": 9643,
+      "lastSeen": "2026-12-21_17-42-07",
       "errorSamples": [],
       "failuresByEnv": {},
       "runsByEnv": {
@@ -102,8 +102,8 @@
       "passCount": 11,
       "failureRate": 0,
       "flakyRate": 0,
-      "avgDurationMs": 20849,
-      "lastSeen": "2026-12-17_15-06-48",
+      "avgDurationMs": 21825,
+      "lastSeen": "2026-12-21_17-42-07",
       "errorSamples": [],
       "failuresByEnv": {},
       "runsByEnv": {
@@ -118,8 +118,8 @@
       "passCount": 11,
       "failureRate": 0,
       "flakyRate": 0,
-      "avgDurationMs": 8894,
-      "lastSeen": "2026-12-17_15-06-48",
+      "avgDurationMs": 9033,
+      "lastSeen": "2026-12-21_17-42-07",
       "errorSamples": [],
       "failuresByEnv": {},
       "runsByEnv": {
@@ -137,20 +137,20 @@
       "mostFrequentError": "strict mode violation",
       "timeoutSuspected": false,
       "environmentSpecific": false,
-      "failureHypothesis": "The strict mode violation suggests a brittle selector issue with the locator resolving to multiple elements.",
-      "recommendation": "Refactor the locator to ensure it targets a single element."
+      "failureHypothesis": "The locator may be targeting multiple elements, causing strict mode violations.",
+      "recommendation": "Review the locator strategy to ensure it targets a single element."
     },
     {
       "testTitle": "NML510 - Trial Balance Report @shard1",
       "stabilityLabel": "Unstable",
       "priority": "High",
-      "failureRate": 36,
+      "failureRate": 27,
       "flakyRate": 9,
-      "mostFrequentError": "none",
+      "mostFrequentError": "Locator not visible",
       "timeoutSuspected": false,
       "environmentSpecific": false,
-      "failureHypothesis": "The visibility check failure may indicate timing issues with the UI rendering.",
-      "recommendation": "Investigate timing adjustments or add waits to ensure elements are visible before assertions."
+      "failureHypothesis": "Timing issues may prevent the locator from being visible when checked.",
+      "recommendation": "Investigate timing adjustments or add waits to ensure visibility."
     },
     {
       "testTitle": "SIMS_TB_SCHOOL - XQuery Report - Execute @shard2",
@@ -161,8 +161,8 @@
       "mostFrequentError": "none",
       "timeoutSuspected": false,
       "environmentSpecific": false,
-      "failureHypothesis": "Flaky behaviour suggests intermittent issues with the report execution timing.",
-      "recommendation": "Review execution timing and consider adding retries for stability."
+      "failureHypothesis": "Flaky behaviour suggests intermittent issues during execution.",
+      "recommendation": "Monitor for patterns in flaky behaviour and consider adding retries."
     },
     {
       "testTitle": "RSS570 - Crystal Report @shard1",
@@ -174,7 +174,7 @@
       "timeoutSuspected": false,
       "environmentSpecific": false,
       "failureHypothesis": "No failures observed across profiled runs.",
-      "recommendation": "Continue monitoring for any changes in stability."
+      "recommendation": "Continue monitoring for stability."
     },
     {
       "testTitle": "Login and Logout @shard2",
@@ -186,7 +186,7 @@
       "timeoutSuspected": false,
       "environmentSpecific": false,
       "failureHypothesis": "No failures observed across profiled runs.",
-      "recommendation": "Continue monitoring for any changes in stability."
+      "recommendation": "Continue monitoring for stability."
     },
     {
       "testTitle": "File upload using SPC420 @shard2",
@@ -198,7 +198,7 @@
       "timeoutSuspected": false,
       "environmentSpecific": false,
       "failureHypothesis": "No failures observed across profiled runs.",
-      "recommendation": "Continue monitoring for any changes in stability."
+      "recommendation": "Continue monitoring for stability."
     },
     {
       "testTitle": "Help screen @shard2",
@@ -210,7 +210,7 @@
       "timeoutSuspected": false,
       "environmentSpecific": false,
       "failureHypothesis": "No failures observed across profiled runs.",
-      "recommendation": "Continue monitoring for any changes in stability."
+      "recommendation": "Continue monitoring for stability."
     }
   ],
   "coFailurePatterns": [
@@ -219,7 +219,7 @@
         "NML510 - Trial Balance Report @shard1",
         "RSS310Q - Attachments @shard2"
       ],
-      "occurrences": 4,
+      "occurrences": 3,
       "possibleCause": ""
     }
   ],
@@ -228,17 +228,17 @@
     "NML510 - Trial Balance Report @shard1"
   ],
   "actionItems": [
-    "Refactor locators in unstable tests to improve reliability.",
-    "Investigate timing issues in the Trial Balance Report test.",
-    "Monitor flaky behaviour in XQuery Report for patterns.",
-    "Review shared dependencies between co-failing tests.",
-    "Continue to ensure stable tests remain monitored for regressions."
+    "Review locator strategies for RSS310Q to avoid strict mode violations.",
+    "Investigate timing adjustments for NML510 to improve visibility.",
+    "Monitor flaky behaviour in SIMS_TB_SCHOOL for patterns.",
+    "Ensure continued stability monitoring for all stable tests.",
+    "Assess shared dependencies between co-failing tests."
   ],
   "executiveSummary": [
-    "100% of runs for RSS310Q failed, indicating severe instability.",
-    "36% failure rate observed for NML510, with additional flaky behaviour.",
-    "Two tests showed co-failure, suggesting potential shared dependencies.",
-    "Stable tests like Login and Logout showed no failures across runs.",
-    "Focus on improving locator reliability and timing in unstable tests."
+    "100% of runs for RSS310Q failed, indicating critical instability.",
+    "27% of runs for NML510 failed, with 9% showing flaky behaviour.",
+    "Two tests co-failed together, suggesting a potential shared dependency.",
+    "Stable tests showed no failures, indicating reliability in those areas.",
+    "Focus on improving locator strategies and timing for unstable tests."
   ]
 }

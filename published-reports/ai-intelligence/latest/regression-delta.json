@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-20T14:17:45.510Z",
-  "pivotDate": "2026-12-13",
+  "generatedAt": "2026-12-21T17:46:25.192Z",
+  "pivotDate": "2026-12-14",
   "beforeWindow": {
-    "from": "2026-11-20",
+    "from": "2026-11-23",
     "to": "2026-12-11",
-    "runsAnalysed": 7
+    "runsAnalysed": 6
   },
   "afterWindow": {
     "from": "2026-12-15",
-    "to": "2026-12-18",
-    "runsAnalysed": 4
+    "to": "2026-12-21",
+    "runsAnalysed": 5
   },
   "beforeEnvs": [
     "UAT"
@@ -22,14 +22,14 @@
   "improvements": [
     {
       "testTitle": "NML510 - Trial Balance Report @shard1",
-      "beforeFailureRate": 43,
-      "afterFailureRate": 25,
+      "beforeFailureRate": 33,
+      "afterFailureRate": 20,
       "beforeFlakyRate": 0,
-      "afterFlakyRate": 25,
-      "failureDelta": -18,
-      "flakyDelta": 25,
+      "afterFlakyRate": 20,
+      "failureDelta": -13,
+      "flakyDelta": 20,
       "verdict": "Improved",
-      "riskLevel": "High",
+      "riskLevel": "Medium",
       "errorSamplesBefore": [
         "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed  Locator: locator('*[id^=ui-id"
       ],
@@ -43,18 +43,18 @@
   "actionItems": [
     "Monitor the flaky behaviour of 'NML510 - Trial Balance Report' closely.",
     "Investigate the timing issues that may have caused the new flakiness.",
-    "Continue to track the stability of other tests in the UAT environment.",
-    "Review the changes made prior to the pivot date for potential impacts.",
-    "Ensure thorough testing of high-risk reports before future deployments."
+    "Continue to track the performance of stable tests for any emerging patterns.",
+    "Review the changes made around the pivot date for potential impacts.",
+    "Ensure thorough testing in UAT to maintain stability before future deployments."
   ],
   "executiveSummary": [
-    "1 improvement was observed in the 'NML510 - Trial Balance Report' with a failure rate drop from 43% to 25%.",
-    "The test now exhibits 25% flaky behaviour, which was previously 0%.",
-    "This pattern may indicate timing issues affecting test reliability.",
+    "One test showed improvement: 'NML510 - Trial Balance Report' reduced failure rate from 33% to 20%.",
+    "This test now exhibits 20% flaky behaviour, which was previously 0%.",
+    "The observed pattern may indicate timing issues affecting test reliability.",
     "Flaky behaviour could reflect instability in the test environment or dependencies.",
-    "May affect the reliability of financial reporting for users relying on this report.",
-    "Further analysis of the test's execution timing may provide insight into the flakiness.",
-    "Monitoring other tests in the UAT environment is recommended to ensure stability.",
-    "Reviewing the changes made before the pivot date could clarify the observed patterns."
+    "Improved stability may enhance report generation consistency for finance staff.",
+    "Further analysis of the flaky behaviour may provide insight into underlying causes.",
+    "Monitoring the impact of these changes is crucial for maintaining operational confidence.",
+    "Continued focus on UAT testing will help identify any emerging issues."
   ]
 }

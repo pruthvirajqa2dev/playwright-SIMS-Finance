@@ -1,0 +1,60 @@
+{
+  "generatedAt": "2026-12-21T17:46:25.192Z",
+  "pivotDate": "2026-12-14",
+  "beforeWindow": {
+    "from": "2026-11-23",
+    "to": "2026-12-11",
+    "runsAnalysed": 6
+  },
+  "afterWindow": {
+    "from": "2026-12-15",
+    "to": "2026-12-21",
+    "runsAnalysed": 5
+  },
+  "beforeEnvs": [
+    "UAT"
+  ],
+  "afterEnvs": [
+    "UAT"
+  ],
+  "overallVerdict": "Improved",
+  "regressions": [],
+  "improvements": [
+    {
+      "testTitle": "NML510 - Trial Balance Report @shard1",
+      "beforeFailureRate": 33,
+      "afterFailureRate": 20,
+      "beforeFlakyRate": 0,
+      "afterFlakyRate": 20,
+      "failureDelta": -13,
+      "flakyDelta": 20,
+      "verdict": "Improved",
+      "riskLevel": "Medium",
+      "errorSamplesBefore": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed  Locator: locator('*[id^=ui-id"
+      ],
+      "errorSamplesAfter": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed  Locator: locator('*[id^=ui-id"
+      ]
+    }
+  ],
+  "newFailures": [],
+  "resolvedFailures": [],
+  "actionItems": [
+    "Monitor the flaky behaviour of 'NML510 - Trial Balance Report' closely.",
+    "Investigate the timing issues that may have caused the new flakiness.",
+    "Continue to track the performance of stable tests for any emerging patterns.",
+    "Review the changes made around the pivot date for potential impacts.",
+    "Ensure thorough testing in UAT to maintain stability before future deployments."
+  ],
+  "executiveSummary": [
+    "One test showed improvement: 'NML510 - Trial Balance Report' reduced failure rate from 33% to 20%.",
+    "This test now exhibits 20% flaky behaviour, which was previously 0%.",
+    "The observed pattern may indicate timing issues affecting test reliability.",
+    "Flaky behaviour could reflect instability in the test environment or dependencies.",
+    "Improved stability may enhance report generation consistency for finance staff.",
+    "Further analysis of the flaky behaviour may provide insight into underlying causes.",
+    "Monitoring the impact of these changes is crucial for maintaining operational confidence.",
+    "Continued focus on UAT testing will help identify any emerging issues."
+  ]
+}
