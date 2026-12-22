@@ -1,0 +1,55 @@
+{
+  "generatedAt": "2026-12-22T15:44:56.213Z",
+  "pivotDate": "2026-12-15",
+  "beforeWindow": {
+    "from": "2026-11-23",
+    "to": "2026-12-11",
+    "runsAnalysed": 6
+  },
+  "afterWindow": {
+    "from": "2026-12-15",
+    "to": "2026-12-22",
+    "runsAnalysed": 6
+  },
+  "beforeEnvs": [
+    "UAT"
+  ],
+  "afterEnvs": [
+    "UAT"
+  ],
+  "overallVerdict": "Improved",
+  "regressions": [],
+  "improvements": [
+    {
+      "testTitle": "NML510 - Trial Balance Report @shard1",
+      "beforeFailureRate": 33,
+      "afterFailureRate": 17,
+      "beforeFlakyRate": 0,
+      "afterFlakyRate": 17,
+      "failureDelta": -16,
+      "flakyDelta": 17,
+      "verdict": "Improved",
+      "riskLevel": "Medium",
+      "errorSamplesBefore": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed  Locator: locator('*[id^=ui-id"
+      ],
+      "errorSamplesAfter": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed  Locator: locator('*[id^=ui-id"
+      ]
+    }
+  ],
+  "newFailures": [],
+  "resolvedFailures": [],
+  "actionItems": [
+    "Investigate the cause of the new flaky behaviour in 'NML510 - Trial Balance Report'.",
+    "Monitor the stability of the 'NML510 - Trial Balance Report' in upcoming runs.",
+    "Review the changes made before the pivot date for potential impacts on test reliability."
+  ],
+  "executiveSummary": [
+    "One test showed improvement: 'NML510 - Trial Balance Report' failure rate decreased from 33% to 17%.",
+    "The same test now exhibits flaky behaviour with a 17% flaky rate post-pivot.",
+    "This pattern may indicate timing issues affecting the visibility of UI elements.",
+    "Improved stability could enhance report generation consistency for finance staff.",
+    "Further analysis of the flaky behaviour may provide insight into underlying issues."
+  ]
+}
