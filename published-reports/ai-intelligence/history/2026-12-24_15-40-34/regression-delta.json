@@ -1,0 +1,72 @@
+{
+  "generatedAt": "2026-12-24T15:40:04.433Z",
+  "pivotDate": "2026-12-17",
+  "beforeWindow": {
+    "from": "2026-11-24",
+    "to": "2026-12-16",
+    "runsAnalysed": 9
+  },
+  "afterWindow": {
+    "from": "2026-12-17",
+    "to": "2026-12-24",
+    "runsAnalysed": 5
+  },
+  "beforeEnvs": [
+    "UAT"
+  ],
+  "afterEnvs": [
+    "UAT"
+  ],
+  "overallVerdict": "Regressed",
+  "regressions": [
+    {
+      "testTitle": "RSS570 - Crystal Report @shard1",
+      "beforeFailureRate": 0,
+      "afterFailureRate": 0,
+      "beforeFlakyRate": 0,
+      "afterFlakyRate": 20,
+      "failureDelta": 0,
+      "flakyDelta": 20,
+      "verdict": "Regressed",
+      "riskLevel": "Low",
+      "errorSamplesBefore": [],
+      "errorSamplesAfter": []
+    }
+  ],
+  "improvements": [],
+  "newFailures": [],
+  "resolvedFailures": [
+    {
+      "testTitle": "NML510 - Trial Balance Report @shard1",
+      "beforeFailureRate": 33,
+      "afterFailureRate": 0,
+      "beforeFlakyRate": 0,
+      "afterFlakyRate": 20,
+      "failureDelta": -33,
+      "flakyDelta": 20,
+      "verdict": "Resolved",
+      "riskLevel": "Low",
+      "errorSamplesBefore": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed  Locator: locator('*[id^=ui-id"
+      ],
+      "errorSamplesAfter": []
+    }
+  ],
+  "actionItems": [
+    "Investigate the cause of the new flaky behaviour in 'RSS570 - Crystal Report'.",
+    "Analyze the timing issues that may have led to the 20% flakiness in 'NML510 - Trial Balance Report'.",
+    "Review the shared dependencies between tests to identify potential instability.",
+    "Conduct a deeper analysis of the test environment to rule out external factors.",
+    "Monitor the performance of both reports in subsequent runs to track any further changes."
+  ],
+  "executiveSummary": [
+    "One regression was observed in 'RSS570 - Crystal Report' with a new flaky rate of 20%.",
+    "One test, 'NML510 - Trial Balance Report', improved from 33% to 0% failure rate.",
+    "The pivot date of December 17, 2026, marks a shift in test stability.",
+    "The new flaky behaviour in 'RSS570' may indicate timing issues introduced by recent changes.",
+    "Flaky tests could reflect underlying instability that may affect report reliability.",
+    "Increased flakiness may lead to inconsistent report generation for finance staff.",
+    "Further investigation into the timing of failures could clarify the observed patterns.",
+    "Comparing test runs before and after the pivot may help isolate contributing factors."
+  ]
+}
