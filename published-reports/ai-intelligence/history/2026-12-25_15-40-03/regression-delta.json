@@ -1,0 +1,85 @@
+{
+  "generatedAt": "2026-12-25T15:39:37.774Z",
+  "pivotDate": "2026-12-18",
+  "beforeWindow": {
+    "from": "2026-11-25",
+    "to": "2026-12-17",
+    "runsAnalysed": 10
+  },
+  "afterWindow": {
+    "from": "2026-12-18",
+    "to": "2026-12-25",
+    "runsAnalysed": 5
+  },
+  "beforeEnvs": [
+    "UAT"
+  ],
+  "afterEnvs": [
+    "UAT"
+  ],
+  "overallVerdict": "Regressed",
+  "regressions": [
+    {
+      "testTitle": "RSS570 - Crystal Report @shard1",
+      "beforeFailureRate": 0,
+      "afterFailureRate": 0,
+      "beforeFlakyRate": 0,
+      "afterFlakyRate": 20,
+      "failureDelta": 0,
+      "flakyDelta": 20,
+      "verdict": "Regressed",
+      "riskLevel": "Low",
+      "errorSamplesBefore": [],
+      "errorSamplesAfter": []
+    },
+    {
+      "testTitle": "Login and Logout @shard2",
+      "beforeFailureRate": 0,
+      "afterFailureRate": 0,
+      "beforeFlakyRate": 0,
+      "afterFlakyRate": 20,
+      "failureDelta": 0,
+      "flakyDelta": 20,
+      "verdict": "Regressed",
+      "riskLevel": "Low",
+      "errorSamplesBefore": [],
+      "errorSamplesAfter": []
+    }
+  ],
+  "improvements": [],
+  "newFailures": [],
+  "resolvedFailures": [
+    {
+      "testTitle": "NML510 - Trial Balance Report @shard1",
+      "beforeFailureRate": 30,
+      "afterFailureRate": 0,
+      "beforeFlakyRate": 10,
+      "afterFlakyRate": 0,
+      "failureDelta": -30,
+      "flakyDelta": -10,
+      "verdict": "Resolved",
+      "riskLevel": "Low",
+      "errorSamplesBefore": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed  Locator: locator('*[id^=ui-id"
+      ],
+      "errorSamplesAfter": []
+    }
+  ],
+  "actionItems": [
+    "Investigate the cause of flaky behaviour in 'RSS570 - Crystal Report' and 'Login and Logout' tests.",
+    "Analyze the impact of the recent code change on test stability.",
+    "Review the environment setup for potential inconsistencies affecting test outcomes.",
+    "Monitor the frequency of flaky tests to identify patterns over time.",
+    "Conduct a deeper analysis of the pre-pivot errors for insights into resolved tests."
+  ],
+  "executiveSummary": [
+    "Two tests regressed with new flaky behaviour: 'RSS570 - Crystal Report' and 'Login and Logout', both showing 20% flakiness.",
+    "One test, 'NML510 - Trial Balance Report', improved from 30% failure to 0% after the pivot date.",
+    "The observed flakiness may indicate timing issues introduced by recent changes.",
+    "This pattern could reflect instability in the test environment or shared dependencies.",
+    "Flaky tests may affect the reliability of report generation and user login processes.",
+    "Further investigation into the flaky tests is recommended to ensure consistent performance.",
+    "Comparing test results across different environments may help isolate the cause of regressions.",
+    "Monitoring the stability of tests during peak usage times could provide additional insights."
+  ]
+}
