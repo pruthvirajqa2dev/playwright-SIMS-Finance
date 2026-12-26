@@ -1,6 +1,17 @@
 {
   "runs": [
     {
+      "timestamp": "2026-12-26_14-50-22",
+      "environment": "UAT",
+      "counts": {
+        "executed": 0,
+        "passed": 0,
+        "failed": 0,
+        "flaky": 0
+      },
+      "executionTimeSec": 0
+    },
+    {
       "timestamp": "2026-12-25_15-34-51",
       "environment": "UAT",
       "counts": {
@@ -318,17 +329,6 @@
         "flaky": 0
       },
       "executionTimeSec": 143
-    },
-    {
-      "timestamp": "2026-11-25_18-35-18",
-      "environment": "UAT",
-      "counts": {
-        "executed": 7,
-        "passed": 5,
-        "failed": 2,
-        "flaky": 0
-      },
-      "executionTimeSec": 364
     }
   ]
 }
