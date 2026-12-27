@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-26T14:54:41.357Z",
-  "runsAnalysed": 14,
-  "runsWithIssues": 14,
+  "generatedAt": "2026-12-27T15:18:30.461Z",
+  "runsAnalysed": 13,
+  "runsWithIssues": 13,
   "reportBaseUrl": "https://pruthvirajqa2dev.github.io/playwright-SIMS-Finance/published-reports/",
   "perTestProfiles": [
     {
       "testTitle": "RSS310Q - Attachments @shard2",
-      "totalRuns": 14,
-      "failureCount": 14,
+      "totalRuns": 13,
+      "failureCount": 13,
       "flakyCount": 0,
       "passCount": 0,
       "failureRate": 100,
       "flakyRate": 0,
-      "avgDurationMs": 70511,
+      "avgDurationMs": 72548,
       "lastSeen": "2026-12-25_15-34-51",
       "errorSamples": [
         "Error: locator.dblclick: Error: strict mode violation: locator('.esr_grid_sort_span').locator('..') resolved to 2 elements:     1) <div>…</div> aka lo"
       ],
       "failuresByEnv": {
-        "UAT": 14
+        "UAT": 13
       },
       "runsByEnv": {
-        "UAT": 14
+        "UAT": 13
       },
       "lastFailureTimestamp": "2026-12-25_15-34-51"
     },
     {
       "testTitle": "NML510 - Trial Balance Report @shard1",
-      "totalRuns": 14,
+      "totalRuns": 13,
       "failureCount": 2,
       "flakyCount": 1,
-      "passCount": 11,
-      "failureRate": 14,
-      "flakyRate": 7,
-      "avgDurationMs": 152505,
+      "passCount": 10,
+      "failureRate": 15,
+      "flakyRate": 8,
+      "avgDurationMs": 158170,
       "lastSeen": "2026-12-25_15-34-51",
       "errorSamples": [
         "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed  Locator: locator('*[id^=ui-id]').locator('text=\"Background "
@@ -42,88 +42,88 @@
         "UAT": 2
       },
       "runsByEnv": {
-        "UAT": 14
+        "UAT": 13
       },
       "lastFailureTimestamp": "2026-12-15_04-37-30"
     },
     {
       "testTitle": "SIMS_TB_SCHOOL - XQuery Report - Execute @shard2",
-      "totalRuns": 14,
+      "totalRuns": 13,
       "failureCount": 0,
       "flakyCount": 2,
-      "passCount": 12,
+      "passCount": 11,
       "failureRate": 0,
-      "flakyRate": 14,
-      "avgDurationMs": 17183,
+      "flakyRate": 15,
+      "avgDurationMs": 17704,
       "lastSeen": "2026-12-25_15-34-51",
       "errorSamples": [],
       "failuresByEnv": {},
       "runsByEnv": {
-        "UAT": 14
+        "UAT": 13
       }
     },
     {
       "testTitle": "RSS570 - Crystal Report @shard1",
-      "totalRuns": 14,
+      "totalRuns": 13,
       "failureCount": 0,
       "flakyCount": 1,
-      "passCount": 13,
+      "passCount": 12,
       "failureRate": 0,
-      "flakyRate": 7,
-      "avgDurationMs": 71129,
+      "flakyRate": 8,
+      "avgDurationMs": 71815,
       "lastSeen": "2026-12-25_15-34-51",
       "errorSamples": [],
       "failuresByEnv": {},
       "runsByEnv": {
-        "UAT": 14
+        "UAT": 13
       }
     },
     {
       "testTitle": "Login and Logout @shard2",
-      "totalRuns": 14,
+      "totalRuns": 13,
       "failureCount": 0,
       "flakyCount": 1,
-      "passCount": 13,
+      "passCount": 12,
       "failureRate": 0,
-      "flakyRate": 7,
-      "avgDurationMs": 12898,
+      "flakyRate": 8,
+      "avgDurationMs": 13300,
       "lastSeen": "2026-12-25_15-34-51",
       "errorSamples": [],
       "failuresByEnv": {},
       "runsByEnv": {
-        "UAT": 14
+        "UAT": 13
       }
     },
     {
       "testTitle": "File upload using SPC420 @shard2",
-      "totalRuns": 14,
+      "totalRuns": 13,
       "failureCount": 0,
       "flakyCount": 0,
-      "passCount": 14,
+      "passCount": 13,
       "failureRate": 0,
       "flakyRate": 0,
-      "avgDurationMs": 23020,
+      "avgDurationMs": 23577,
       "lastSeen": "2026-12-25_15-34-51",
       "errorSamples": [],
       "failuresByEnv": {},
       "runsByEnv": {
-        "UAT": 14
+        "UAT": 13
       }
     },
     {
       "testTitle": "Help screen @shard2",
-      "totalRuns": 14,
+      "totalRuns": 13,
       "failureCount": 0,
       "flakyCount": 0,
-      "passCount": 14,
+      "passCount": 13,
       "failureRate": 0,
       "flakyRate": 0,
-      "avgDurationMs": 9450,
+      "avgDurationMs": 9597,
       "lastSeen": "2026-12-25_15-34-51",
       "errorSamples": [],
       "failuresByEnv": {},
       "runsByEnv": {
-        "UAT": 14
+        "UAT": 13
       }
     }
   ],
@@ -137,27 +137,27 @@
       "mostFrequentError": "strict mode violation",
       "timeoutSuspected": false,
       "environmentSpecific": false,
-      "failureHypothesis": "The test may be failing due to a strict mode violation caused by multiple elements being resolved.",
-      "recommendation": "Review the locator strategy to ensure it targets a single element."
+      "failureHypothesis": "The strict mode violation suggests a brittle selector issue due to multiple matching elements.",
+      "recommendation": "Refactor the locator to ensure it targets a unique element."
     },
     {
       "testTitle": "NML510 - Trial Balance Report @shard1",
       "stabilityLabel": "Flaky",
       "priority": "Medium",
-      "failureRate": 14,
-      "flakyRate": 7,
+      "failureRate": 15,
+      "flakyRate": 8,
       "mostFrequentError": "none",
       "timeoutSuspected": false,
       "environmentSpecific": false,
-      "failureHypothesis": "Flaky behaviour may suggest timing issues with element visibility.",
-      "recommendation": "Investigate the timing of element rendering in the report generation."
+      "failureHypothesis": "The flaky behaviour may indicate timing issues with element visibility.",
+      "recommendation": "Implement waits to ensure elements are fully loaded before assertions."
     },
     {
       "testTitle": "SIMS_TB_SCHOOL - XQuery Report - Execute @shard2",
       "stabilityLabel": "Stable",
       "priority": "Low",
       "failureRate": 0,
-      "flakyRate": 14,
+      "flakyRate": 15,
       "mostFrequentError": "none",
       "timeoutSuspected": false,
       "environmentSpecific": false,
@@ -169,7 +169,7 @@
       "stabilityLabel": "Stable",
       "priority": "Low",
       "failureRate": 0,
-      "flakyRate": 7,
+      "flakyRate": 8,
       "mostFrequentError": "none",
       "timeoutSuspected": false,
       "environmentSpecific": false,
@@ -181,7 +181,7 @@
       "stabilityLabel": "Stable",
       "priority": "Low",
       "failureRate": 0,
-      "flakyRate": 7,
+      "flakyRate": 8,
       "mostFrequentError": "none",
       "timeoutSuspected": false,
       "environmentSpecific": false,
@@ -228,16 +228,17 @@
     "NML510 - Trial Balance Report @shard1"
   ],
   "actionItems": [
-    "Investigate the locator strategy in RSS310Q for strict mode violations.",
-    "Analyze timing issues in NML510 related to element visibility.",
-    "Monitor stable tests for any emerging instability.",
-    "Review shared dependencies between co-failing tests."
+    "Investigate the brittle selector in RSS310Q to prevent strict mode violations.",
+    "Enhance element visibility checks in NML510 to reduce flaky behaviour.",
+    "Monitor stable tests for any emerging issues to maintain reliability.",
+    "Review co-failure patterns for shared dependencies impacting NML510 and RSS310Q.",
+    "Conduct a thorough analysis of test durations to identify potential performance bottlenecks."
   ],
   "executiveSummary": [
     "100% of runs for RSS310Q failed, indicating a critical issue.",
-    "14% of runs for NML510 had failures, with some flaky behaviour.",
-    "Two tests co-failed together, suggesting a potential shared dependency.",
-    "Stable tests showed no failures, but should be monitored for changes.",
-    "Focus on improving the locator strategy and timing issues in reports."
+    "15% failure rate observed for NML510, with 8% flaky behaviour.",
+    "Stable tests showed no failures, maintaining reliability across runs.",
+    "Co-failure between NML510 and RSS310Q suggests a shared dependency.",
+    "Focus on improving the selector in RSS310Q and visibility in NML510."
   ]
 }

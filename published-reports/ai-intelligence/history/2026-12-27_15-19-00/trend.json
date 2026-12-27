@@ -1,0 +1,456 @@
+{
+  "generatedAt": "2026-12-27T15:18:18.073Z",
+  "runsAnalysed": 19,
+  "weekendExcluded": 11,
+  "dateRange": {
+    "from": "2026-11-27",
+    "to": "2026-12-25"
+  },
+  "overallHealthScore": 50,
+  "trendDirection": "Improving",
+  "successRate": 0,
+  "avgTestPassRate": 57,
+  "flakyRate": 26,
+  "byEnvironment": {
+    "UAT": {
+      "total": 19,
+      "failures": 13,
+      "flaky": 5,
+      "avgSuccess": 57,
+      "runs": [
+        {
+          "timestamp": "2026-12-27_15-13-13",
+          "successRate": 0,
+          "flaky": false,
+          "isWeekend": true
+        },
+        {
+          "timestamp": "2026-12-26_14-50-22",
+          "successRate": 0,
+          "flaky": false,
+          "isWeekend": true
+        },
+        {
+          "timestamp": "2026-12-25_15-34-51",
+          "successRate": 86,
+          "flaky": true,
+          "isWeekend": false
+        },
+        {
+          "timestamp": "2026-12-24_15-34-46",
+          "successRate": 86,
+          "flaky": true,
+          "isWeekend": false
+        },
+        {
+          "timestamp": "2026-12-23_15-37-14",
+          "successRate": 86,
+          "flaky": false,
+          "isWeekend": false
+        },
+        {
+          "timestamp": "2026-12-22_15-39-27",
+          "successRate": 86,
+          "flaky": false,
+          "isWeekend": false
+        },
+        {
+          "timestamp": "2026-12-21_17-42-07",
+          "successRate": 86,
+          "flaky": false,
+          "isWeekend": false
+        },
+        {
+          "timestamp": "2026-12-20_14-13-26",
+          "successRate": 0,
+          "flaky": false,
+          "isWeekend": true
+        },
+        {
+          "timestamp": "2026-12-19_14-00-38",
+          "successRate": 0,
+          "flaky": false,
+          "isWeekend": true
+        },
+        {
+          "timestamp": "2026-12-18_14-51-27",
+          "successRate": 0,
+          "flaky": false,
+          "isWeekend": false
+        },
+        {
+          "timestamp": "2026-12-17_15-06-48",
+          "successRate": 86,
+          "flaky": true,
+          "isWeekend": false
+        },
+        {
+          "timestamp": "2026-12-16_18-45-29",
+          "successRate": 86,
+          "flaky": false,
+          "isWeekend": false
+        },
+        {
+          "timestamp": "2026-12-16_03-35-13",
+          "successRate": 86,
+          "flaky": false,
+          "isWeekend": false
+        },
+        {
+          "timestamp": "2026-12-15_04-37-30",
+          "successRate": 71,
+          "flaky": false,
+          "isWeekend": false
+        },
+        {
+          "timestamp": "2026-12-13_23-38-27",
+          "successRate": 0,
+          "flaky": false,
+          "isWeekend": true
+        },
+        {
+          "timestamp": "2026-12-12_23-51-04",
+          "successRate": 0,
+          "flaky": false,
+          "isWeekend": true
+        },
+        {
+          "timestamp": "2026-12-12_01-18-22",
+          "successRate": 0,
+          "flaky": false,
+          "isWeekend": true
+        },
+        {
+          "timestamp": "2026-12-11_01-14-07",
+          "successRate": 0,
+          "flaky": false,
+          "isWeekend": false
+        },
+        {
+          "timestamp": "2026-12-09_23-14-39",
+          "successRate": 0,
+          "flaky": false,
+          "isWeekend": false
+        },
+        {
+          "timestamp": "2026-12-08_20-10-58",
+          "successRate": 0,
+          "flaky": false,
+          "isWeekend": false
+        },
+        {
+          "timestamp": "2026-12-07_21-34-21",
+          "successRate": 0,
+          "flaky": false,
+          "isWeekend": false
+        },
+        {
+          "timestamp": "2026-12-06_16-58-37",
+          "successRate": 0,
+          "flaky": false,
+          "isWeekend": true
+        },
+        {
+          "timestamp": "2026-12-05_16-57-56",
+          "successRate": 0,
+          "flaky": false,
+          "isWeekend": true
+        },
+        {
+          "timestamp": "2026-12-04_16-44-23",
+          "successRate": 86,
+          "flaky": true,
+          "isWeekend": false
+        },
+        {
+          "timestamp": "2026-12-03_09-57-42",
+          "successRate": 86,
+          "flaky": false,
+          "isWeekend": false
+        },
+        {
+          "timestamp": "2026-12-02_05-30-03",
+          "successRate": 86,
+          "flaky": false,
+          "isWeekend": false
+        },
+        {
+          "timestamp": "2026-11-30_20-58-21",
+          "successRate": 0,
+          "flaky": false,
+          "isWeekend": false
+        },
+        {
+          "timestamp": "2026-11-29_16-52-40",
+          "successRate": 0,
+          "flaky": false,
+          "isWeekend": true
+        },
+        {
+          "timestamp": "2026-11-28_16-48-31",
+          "successRate": 0,
+          "flaky": false,
+          "isWeekend": true
+        },
+        {
+          "timestamp": "2026-11-27_17-59-47",
+          "successRate": 71,
+          "flaky": true,
+          "isWeekend": false
+        }
+      ],
+      "failureRuns": [
+        {
+          "timestamp": "2026-12-25_15-34-51",
+          "successRate": 86,
+          "flaky": true,
+          "isWeekend": false
+        },
+        {
+          "timestamp": "2026-12-24_15-34-46",
+          "successRate": 86,
+          "flaky": true,
+          "isWeekend": false
+        },
+        {
+          "timestamp": "2026-12-23_15-37-14",
+          "successRate": 86,
+          "flaky": false,
+          "isWeekend": false
+        },
+        {
+          "timestamp": "2026-12-22_15-39-27",
+          "successRate": 86,
+          "flaky": false,
+          "isWeekend": false
+        },
+        {
+          "timestamp": "2026-12-21_17-42-07",
+          "successRate": 86,
+          "flaky": false,
+          "isWeekend": false
+        },
+        {
+          "timestamp": "2026-12-17_15-06-48",
+          "successRate": 86,
+          "flaky": true,
+          "isWeekend": false
+        },
+        {
+          "timestamp": "2026-12-16_18-45-29",
+          "successRate": 86,
+          "flaky": false,
+          "isWeekend": false
+        },
+        {
+          "timestamp": "2026-12-16_03-35-13",
+          "successRate": 86,
+          "flaky": false,
+          "isWeekend": false
+        },
+        {
+          "timestamp": "2026-12-15_04-37-30",
+          "successRate": 71,
+          "flaky": false,
+          "isWeekend": false
+        },
+        {
+          "timestamp": "2026-12-04_16-44-23",
+          "successRate": 86,
+          "flaky": true,
+          "isWeekend": false
+        },
+        {
+          "timestamp": "2026-12-03_09-57-42",
+          "successRate": 86,
+          "flaky": false,
+          "isWeekend": false
+        },
+        {
+          "timestamp": "2026-12-02_05-30-03",
+          "successRate": 86,
+          "flaky": false,
+          "isWeekend": false
+        },
+        {
+          "timestamp": "2026-11-27_17-59-47",
+          "successRate": 71,
+          "flaky": true,
+          "isWeekend": false
+        }
+      ],
+      "flakyRuns": [
+        {
+          "timestamp": "2026-12-25_15-34-51",
+          "successRate": 86,
+          "flaky": true,
+          "isWeekend": false
+        },
+        {
+          "timestamp": "2026-12-24_15-34-46",
+          "successRate": 86,
+          "flaky": true,
+          "isWeekend": false
+        },
+        {
+          "timestamp": "2026-12-17_15-06-48",
+          "successRate": 86,
+          "flaky": true,
+          "isWeekend": false
+        },
+        {
+          "timestamp": "2026-12-04_16-44-23",
+          "successRate": 86,
+          "flaky": true,
+          "isWeekend": false
+        },
+        {
+          "timestamp": "2026-11-27_17-59-47",
+          "successRate": 71,
+          "flaky": true,
+          "isWeekend": false
+        }
+      ]
+    }
+  },
+  "weekendRuns": [
+    {
+      "timestamp": "2026-12-27_15-13-13",
+      "date": "2026-12-27",
+      "dayOfWeek": "Sunday",
+      "environment": "UAT",
+      "outcome": "zero-execution",
+      "successRate": 0
+    },
+    {
+      "timestamp": "2026-12-26_14-50-22",
+      "date": "2026-12-26",
+      "dayOfWeek": "Saturday",
+      "environment": "UAT",
+      "outcome": "zero-execution",
+      "successRate": 0
+    },
+    {
+      "timestamp": "2026-12-20_14-13-26",
+      "date": "2026-12-20",
+      "dayOfWeek": "Sunday",
+      "environment": "UAT",
+      "outcome": "zero-execution",
+      "successRate": 0
+    },
+    {
+      "timestamp": "2026-12-19_14-00-38",
+      "date": "2026-12-19",
+      "dayOfWeek": "Saturday",
+      "environment": "UAT",
+      "outcome": "zero-execution",
+      "successRate": 0
+    },
+    {
+      "timestamp": "2026-12-13_23-38-27",
+      "date": "2026-12-13",
+      "dayOfWeek": "Sunday",
+      "environment": "UAT",
+      "outcome": "zero-execution",
+      "successRate": 0
+    },
+    {
+      "timestamp": "2026-12-12_23-51-04",
+      "date": "2026-12-12",
+      "dayOfWeek": "Saturday",
+      "environment": "UAT",
+      "outcome": "zero-execution",
+      "successRate": 0
+    },
+    {
+      "timestamp": "2026-12-12_01-18-22",
+      "date": "2026-12-12",
+      "dayOfWeek": "Saturday",
+      "environment": "UAT",
+      "outcome": "zero-execution",
+      "successRate": 0
+    },
+    {
+      "timestamp": "2026-12-06_16-58-37",
+      "date": "2026-12-06",
+      "dayOfWeek": "Sunday",
+      "environment": "UAT",
+      "outcome": "zero-execution",
+      "successRate": 0
+    },
+    {
+      "timestamp": "2026-12-05_16-57-56",
+      "date": "2026-12-05",
+      "dayOfWeek": "Saturday",
+      "environment": "UAT",
+      "outcome": "zero-execution",
+      "successRate": 0
+    },
+    {
+      "timestamp": "2026-11-29_16-52-40",
+      "date": "2026-11-29",
+      "dayOfWeek": "Sunday",
+      "environment": "UAT",
+      "outcome": "zero-execution",
+      "successRate": 0
+    },
+    {
+      "timestamp": "2026-11-28_16-48-31",
+      "date": "2026-11-28",
+      "dayOfWeek": "Saturday",
+      "environment": "UAT",
+      "outcome": "zero-execution",
+      "successRate": 0
+    }
+  ],
+  "patterns": [
+    {
+      "patternType": "Chronic Flakiness",
+      "description": "5 runs exhibited flaky behaviour, indicating instability in certain tests. This suggests a need for further investigation into these tests.",
+      "affectedRuns": 5,
+      "severity": "Medium",
+      "recommendation": "Identify and stabilize the tests exhibiting flaky behaviour."
+    },
+    {
+      "patternType": "Degrading Trend",
+      "description": "The average test pass rate improved from 47% to 61% over the last 7 runs, indicating a positive trend.",
+      "affectedRuns": 7,
+      "severity": "Low",
+      "recommendation": "Continue monitoring to ensure this trend persists."
+    },
+    {
+      "patternType": "Recurring Outage",
+      "description": "13 out of 19 runs experienced failures, indicating a recurring issue that needs addressing.",
+      "affectedRuns": 13,
+      "severity": "High",
+      "recommendation": "Conduct a thorough review of the tests failing to identify root causes."
+    }
+  ],
+  "riskPeriods": [
+    {
+      "period": "2026-12-15 to 2026-12-18",
+      "description": "4 consecutive runs recorded failures, indicating a potential issue during this period."
+    },
+    {
+      "period": "2026-12-21 to 2026-12-25",
+      "description": "5 consecutive runs with failures suggest a persistent issue that may need urgent attention."
+    }
+  ],
+  "actionItems": [
+    "Investigate flaky tests to reduce instability.",
+    "Analyze failure patterns during identified risk periods.",
+    "Enhance monitoring of test runs to capture more detailed metrics.",
+    "Review test dependencies and configurations for potential issues.",
+    "Consider implementing more robust error handling in tests."
+  ],
+  "executiveSummary": [
+    "0% of business-day runs were fully passed with no failures.",
+    "13 out of 19 runs had at least one test failure, indicating instability.",
+    "5 runs exhibited flaky behaviour, suggesting potential test reliability issues.",
+    "The average test pass rate improved from 47% to 61% in the last 7 runs.",
+    "4 consecutive runs with failures were observed between December 15 and 18.",
+    "5 consecutive runs with failures occurred from December 21 to 25.",
+    "These patterns may indicate underlying issues that need investigation.",
+    "Focus on stabilizing flaky tests and analyzing failure trends for improvement."
+  ]
+}
