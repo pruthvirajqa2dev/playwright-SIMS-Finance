@@ -1,23 +1,29 @@
 {
-  "generatedAt": "2026-12-27T15:18:18.073Z",
+  "generatedAt": "2026-12-28T18:45:59.155Z",
   "runsAnalysed": 19,
   "weekendExcluded": 11,
   "dateRange": {
-    "from": "2026-11-27",
-    "to": "2026-12-25"
+    "from": "2026-11-30",
+    "to": "2026-12-28"
   },
   "overallHealthScore": 50,
   "trendDirection": "Improving",
   "successRate": 0,
-  "avgTestPassRate": 57,
-  "flakyRate": 26,
+  "avgTestPassRate": 58,
+  "flakyRate": 21,
   "byEnvironment": {
     "UAT": {
       "total": 19,
       "failures": 13,
-      "flaky": 5,
-      "avgSuccess": 57,
+      "flaky": 4,
+      "avgSuccess": 58,
       "runs": [
+        {
+          "timestamp": "2026-12-28_18-40-53",
+          "successRate": 86,
+          "flaky": false,
+          "isWeekend": false
+        },
         {
           "timestamp": "2026-12-27_15-13-13",
           "successRate": 0,
@@ -191,15 +197,15 @@
           "successRate": 0,
           "flaky": false,
           "isWeekend": true
-        },
-        {
-          "timestamp": "2026-11-27_17-59-47",
-          "successRate": 71,
-          "flaky": true,
-          "isWeekend": false
         }
       ],
       "failureRuns": [
+        {
+          "timestamp": "2026-12-28_18-40-53",
+          "successRate": 86,
+          "flaky": false,
+          "isWeekend": false
+        },
         {
           "timestamp": "2026-12-25_15-34-51",
           "successRate": 86,
@@ -271,12 +277,6 @@
           "successRate": 86,
           "flaky": false,
           "isWeekend": false
-        },
-        {
-          "timestamp": "2026-11-27_17-59-47",
-          "successRate": 71,
-          "flaky": true,
-          "isWeekend": false
         }
       ],
       "flakyRuns": [
@@ -301,12 +301,6 @@
         {
           "timestamp": "2026-12-04_16-44-23",
           "successRate": 86,
-          "flaky": true,
-          "isWeekend": false
-        },
-        {
-          "timestamp": "2026-11-27_17-59-47",
-          "successRate": 71,
           "flaky": true,
           "isWeekend": false
         }
@@ -406,51 +400,45 @@
   "patterns": [
     {
       "patternType": "Chronic Flakiness",
-      "description": "5 runs exhibited flaky behaviour, indicating instability in certain tests. This suggests a need for further investigation into these tests.",
-      "affectedRuns": 5,
+      "description": "Four runs exhibited flaky tests, indicating potential instability in specific tests.",
+      "affectedRuns": 4,
       "severity": "Medium",
       "recommendation": "Identify and stabilize the tests exhibiting flaky behaviour."
     },
     {
       "patternType": "Degrading Trend",
-      "description": "The average test pass rate improved from 47% to 61% over the last 7 runs, indicating a positive trend.",
+      "description": "The average test pass rate improved from 49% to 61% in the last 7 runs, suggesting a positive trend.",
       "affectedRuns": 7,
       "severity": "Low",
-      "recommendation": "Continue monitoring to ensure this trend persists."
+      "recommendation": "Continue monitoring to confirm sustained improvement in test stability."
     },
     {
-      "patternType": "Recurring Outage",
-      "description": "13 out of 19 runs experienced failures, indicating a recurring issue that needs addressing.",
-      "affectedRuns": 13,
+      "patternType": "Failure Cluster",
+      "description": "Six consecutive runs from December 21 to December 28 recorded failures, indicating a potential issue.",
+      "affectedRuns": 6,
       "severity": "High",
-      "recommendation": "Conduct a thorough review of the tests failing to identify root causes."
+      "recommendation": "Investigate the cause of failures during this period for resolution."
     }
   ],
   "riskPeriods": [
     {
-      "period": "2026-12-15 to 2026-12-18",
-      "description": "4 consecutive runs recorded failures, indicating a potential issue during this period."
-    },
-    {
-      "period": "2026-12-21 to 2026-12-25",
-      "description": "5 consecutive runs with failures suggest a persistent issue that may need urgent attention."
+      "period": "2026-12-21 to 2026-12-28",
+      "description": "This period saw a significant cluster of failures, warranting further investigation."
     }
   ],
   "actionItems": [
-    "Investigate flaky tests to reduce instability.",
-    "Analyze failure patterns during identified risk periods.",
-    "Enhance monitoring of test runs to capture more detailed metrics.",
-    "Review test dependencies and configurations for potential issues.",
-    "Consider implementing more robust error handling in tests."
+    "Investigate the failure cluster from December 21 to December 28.",
+    "Identify and address flaky tests to improve overall stability.",
+    "Monitor test performance trends to ensure continued improvement."
   ],
   "executiveSummary": [
-    "0% of business-day runs were fully passed with no failures.",
-    "13 out of 19 runs had at least one test failure, indicating instability.",
-    "5 runs exhibited flaky behaviour, suggesting potential test reliability issues.",
-    "The average test pass rate improved from 47% to 61% in the last 7 runs.",
-    "4 consecutive runs with failures were observed between December 15 and 18.",
-    "5 consecutive runs with failures occurred from December 21 to 25.",
-    "These patterns may indicate underlying issues that need investigation.",
-    "Focus on stabilizing flaky tests and analyzing failure trends for improvement."
+    "0% of business-day runs achieved full pass rates with no flakiness.",
+    "13 out of 19 runs experienced test failures, averaging a 58% pass rate.",
+    "The last 7 runs showed an improvement in pass rate from 49% to 61%.",
+    "Four runs exhibited flaky tests, indicating potential instability.",
+    "A failure cluster occurred from December 21 to December 28, with 6 consecutive runs failing.",
+    "This pattern may indicate underlying issues that need addressing.",
+    "May affect the reliability of financial reporting and processing.",
+    "Focus on investigating the recent failure cluster and flaky tests."
   ]
 }
