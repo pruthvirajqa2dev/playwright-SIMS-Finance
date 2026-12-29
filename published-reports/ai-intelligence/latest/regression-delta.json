@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-28T18:46:21.196Z",
-  "pivotDate": "2026-12-21",
+  "generatedAt": "2026-12-29T16:26:23.244Z",
+  "pivotDate": "2026-12-22",
   "beforeWindow": {
     "from": "2026-11-30",
-    "to": "2026-12-18",
-    "runsAnalysed": 7
+    "to": "2026-12-21",
+    "runsAnalysed": 8
   },
   "afterWindow": {
-    "from": "2026-12-21",
-    "to": "2026-12-28",
+    "from": "2026-12-22",
+    "to": "2026-12-29",
     "runsAnalysed": 6
   },
   "beforeEnvs": [
@@ -51,12 +51,12 @@
   "resolvedFailures": [
     {
       "testTitle": "NML510 - Trial Balance Report @shard1",
-      "beforeFailureRate": 14,
+      "beforeFailureRate": 13,
       "afterFailureRate": 0,
-      "beforeFlakyRate": 14,
+      "beforeFlakyRate": 13,
       "afterFlakyRate": 0,
-      "failureDelta": -14,
-      "flakyDelta": -14,
+      "failureDelta": -13,
+      "flakyDelta": -13,
       "verdict": "Resolved",
       "riskLevel": "Low",
       "errorSamplesBefore": [
@@ -67,19 +67,16 @@
   ],
   "actionItems": [
     "Investigate the cause of flaky behaviour in 'RSS570 - Crystal Report' and 'Login and Logout' tests.",
-    "Analyze the impact of the recent code changes on test stability.",
-    "Review the environment setup for potential confounding factors affecting test outcomes.",
-    "Monitor the flaky tests closely to identify patterns in their failures.",
-    "Conduct a deeper analysis of the pre-pivot errors for insights into the resolved test."
+    "Analyze the impact of the recent code changes on test stability in UAT environment.",
+    "Review the error logs for pre-pivot failures in 'NML510 - Trial Balance Report' for insights.",
+    "Conduct a thorough examination of timing issues that may have emerged post-pivot.",
+    "Monitor the flaky tests closely to determine if the issue persists in future runs."
   ],
   "executiveSummary": [
-    "Two tests regressed with new flaky behaviour after the pivot on 2026-12-21.",
-    "Both 'RSS570 - Crystal Report' and 'Login and Logout' tests showed 17% flakiness post-pivot.",
-    "One test, 'NML510 - Trial Balance Report', improved from 14% to 0% failure rate.",
-    "The observed flakiness may indicate timing issues introduced by recent code changes.",
-    "This pattern could reflect instability in the shared test environment.",
-    "Flaky tests may affect the reliability of financial reporting processes.",
-    "Further investigation into the flaky tests is recommended to ensure stability.",
-    "Reviewing the environment setup may help isolate the cause of the regressions."
+    "Two tests, 'RSS570 - Crystal Report' and 'Login and Logout', showed new flaky behaviour after the pivot date.",
+    "Flaky rates increased from 0% to 17% for both tests, suggesting potential timing issues introduced by recent changes.",
+    "One test, 'NML510 - Trial Balance Report', improved from 13% to 0% failure rate, indicating successful resolution of prior issues.",
+    "The observed flaky behaviour may affect the reliability of reporting and user authentication processes.",
+    "Further investigation into the timing of test executions may clarify the cause of the new flakiness."
   ]
 }
