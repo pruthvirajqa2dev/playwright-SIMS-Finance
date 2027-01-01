@@ -1,0 +1,73 @@
+{
+  "generatedAt": "2027-01-01T16:39:50.577Z",
+  "pivotDate": "2026-12-25",
+  "beforeWindow": {
+    "from": "2026-12-03",
+    "to": "2026-12-24",
+    "runsAnalysed": 10
+  },
+  "afterWindow": {
+    "from": "2026-12-25",
+    "to": "2027-01-01",
+    "runsAnalysed": 6
+  },
+  "beforeEnvs": [
+    "UAT"
+  ],
+  "afterEnvs": [
+    "UAT"
+  ],
+  "overallVerdict": "Regressed",
+  "regressions": [
+    {
+      "testTitle": "Login and Logout @shard2",
+      "beforeFailureRate": 0,
+      "afterFailureRate": 0,
+      "beforeFlakyRate": 0,
+      "afterFlakyRate": 17,
+      "failureDelta": 0,
+      "flakyDelta": 17,
+      "verdict": "Regressed",
+      "riskLevel": "Low",
+      "errorSamplesBefore": [],
+      "errorSamplesAfter": []
+    },
+    {
+      "testTitle": "NML510 - Trial Balance Report @shard1",
+      "beforeFailureRate": 10,
+      "afterFailureRate": 17,
+      "beforeFlakyRate": 10,
+      "afterFlakyRate": 0,
+      "failureDelta": 7,
+      "flakyDelta": -10,
+      "verdict": "Regressed",
+      "riskLevel": "Medium",
+      "errorSamplesBefore": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed  Locator: locator('*[id^=ui-id"
+      ],
+      "errorSamplesAfter": [
+        "\u001b[31mTest timeout of 200000ms exceeded.\u001b[39m"
+      ]
+    }
+  ],
+  "improvements": [],
+  "newFailures": [],
+  "resolvedFailures": [],
+  "actionItems": [
+    "Investigate the timing issue causing flakiness in 'Login and Logout @shard2'.",
+    "Analyze the timeout errors in 'NML510 - Trial Balance Report' for potential performance bottlenecks.",
+    "Review the shared dependencies between tests to identify common failure patterns.",
+    "Conduct a comparison of failure rates across different environments to isolate issues.",
+    "Monitor the stability of tests in the UAT environment during peak usage times."
+  ],
+  "executiveSummary": [
+    "Two tests regressed after the pivot date of 2026-12-25.",
+    "'NML510 - Trial Balance Report' failure rate increased from 10% to 17%, indicating potential performance issues.",
+    "'Login and Logout @shard2' showed new flaky behaviour, suggesting timing issues may be present.",
+    "This pattern may indicate instability affecting report generation for finance staff.",
+    "Increased failure rates could lead to intermittent issues in financial reporting processes.",
+    "Further analysis of the timing issues may provide insight into the observed flakiness.",
+    "Comparing failure rates across environments could help clarify the regression's impact.",
+    "Monitoring test performance during peak hours may reveal underlying causes of instability."
+  ]
+}
